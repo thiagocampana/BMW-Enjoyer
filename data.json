@@ -1,0 +1,4129 @@
+[
+  {
+    "nome": "BMW X5",
+    "versoes": [
+      {
+        "geracao": "G05 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "375 cv",
+        "categoria": "SUV de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,G05%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,G05%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,G05%20(2019-Atual)"
+        ],
+        "preco": "R$ 650.000",
+        "descricao": "A geração atual do líder do segmento de SUVs de luxo, combinando versatilidade, conforto e performance inigualável com tecnologia de ponta.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "53 kgfm",
+        "aceleracao": "5.4s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introdução do sistema híbrido-leve de 48V, melhorando a eficiência e a resposta do motor.",
+        "perfilUso": [
+          "Família",
+          "Viagem",
+          "Luxo",
+          "Tecnologia",
+          "Espaço",
+          "Segurança",
+          "Conforto"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Alpine White",
+            "nome_pt": "Branco Alpino",
+            "hex": "#F0F2F5"
+          },
+          {
+            "nome": "Black Sapphire Metallic",
+            "nome_pt": "Preto Safira Metálico",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Brooklyn Grey Metallic",
+            "nome_pt": "Cinza Brooklyn Metálico",
+            "hex": "#8C929A"
+          },
+          {
+            "nome": "Skyscraper Grey Metallic",
+            "nome_pt": "Cinza Skyscraper Metálico",
+            "hex": "#5A626C"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F15 (2013-2018)",
+        "ano": "2015",
+        "potencia": "306 cv",
+        "categoria": "SUV de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,F15%20(2013-2018)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,F15%20(2013-2018)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,F15%20(2013-2018)"
+        ],
+        "preco": "R$ 220.000 (Usado)",
+        "descricao": "A terceira geração do X5 (F15) focou em luxo e eficiência, com um design mais esculpido e a introdução de motores turbo mais avançados e sistemas de assistência ao motorista.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Turbo",
+        "torque": "40.8 kgfm",
+        "aceleracao": "6.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G05)",
+        "pontoChave": "Foco em eficiência e tecnologia, com aerodinâmica aprimorada e a introdução de mais assistentes de condução.",
+        "perfilUso": [
+          "Família",
+          "Viagem",
+          "Luxo",
+          "Conforto",
+          "Espaço"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Alpine White",
+            "nome_pt": "Branco Alpino",
+            "hex": "#F0F2F5"
+          },
+          {
+            "nome": "Black Sapphire Metallic",
+            "nome_pt": "Preto Safira Metálico",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Space Grey Metallic",
+            "nome_pt": "Cinza Space Metálico",
+            "hex": "#808285"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E70 (2006-2013)",
+        "ano": "2008",
+        "potencia": "306 cv",
+        "categoria": "SUV de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,E70%20(2006-2013)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,E70%20(2006-2013)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,E70%20(2006-2013)"
+        ],
+        "preco": "R$ 110.000 (Usado)",
+        "descricao": "A segunda geração do X5, maior e mais luxuosa. Introduziu a opção de sete lugares e o sistema iDrive, solidificando sua posição como líder de mercado.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Turbo",
+        "torque": "40.8 kgfm",
+        "aceleracao": "6.8s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F15)",
+        "pontoChave": "Primeira geração do X5 a oferecer uma terceira fila de assentos, aumentando sua versatilidade familiar.",
+        "perfilUso": [
+          "Família",
+          "Espaço",
+          "Robustez",
+          "Viagem",
+          "Segurança"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Titanium Silver Metallic",
+            "nome_pt": "Prata Titanium Metálico",
+            "hex": "#A7A8A9"
+          },
+          {
+            "nome": "Black Sapphire Metallic",
+            "nome_pt": "Preto Safira Metálico",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Monaco Blue Metallic",
+            "nome_pt": "Azul Monaco Metálico",
+            "hex": "#002D62"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E53 (1999-2006)",
+        "ano": "2001",
+        "potencia": "282 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,E53%20(1999-2006)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,E53%20(1999-2006)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5,E53%20(1999-2006)"
+        ],
+        "preco": "R$ 60.000 (Usado)",
+        "descricao": "A primeira geração (E53) que definiu o conceito de 'Sport Activity Vehicle'. Um marco que combinou a robustez de um SUV com a dirigibilidade de um sedã BMW.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8",
+        "torque": "44.9 kgfm",
+        "aceleracao": "7.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E70)",
+        "pontoChave": "O modelo pioneiro que criou o segmento de SUVs de luxo com foco na performance em estrada.",
+        "perfilUso": [
+          "Performance",
+          "Status",
+          "Inovação",
+          "Robustez",
+          "Dirigibilidade"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Imola Red",
+            "nome_pt": "Vermelho Imola",
+            "hex": "#E60026"
+          },
+          {
+            "nome": "Topaz Blue Metallic",
+            "nome_pt": "Azul Topaz Metálico",
+            "hex": "#004B8D"
+          },
+          {
+            "nome": "Steel Grey Metallic",
+            "nome_pt": "Cinza Steel Metálico",
+            "hex": "#6C7074"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW 320i",
+    "versoes": [
+      {
+        "geracao": "G20 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "184 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,G20%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,G20%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,G20%20(2019-Atual)"
+        ],
+        "preco": "R$ 322.950",
+        "descricao": "A geração G20 do sedã esportivo mais icônico do mundo, oferecendo um equilíbrio perfeito entre elegância, tecnologia e prazer de dirigir.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "30.6 kgfm",
+        "aceleracao": "7.1s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introduziu o painel de instrumentos totalmente digital e um design mais agressivo e tecnológico.",
+        "perfilUso": [
+          "Executivo",
+          "Urbano",
+          "Prazer ao Dirigir",
+          "Tecnologia",
+          "Performance",
+          "Design Esportivo"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Alpine White",
+            "nome_pt": "Branco Alpino",
+            "hex": "#F0F2F5"
+          },
+          {
+            "nome": "Black Sapphire Metallic",
+            "nome_pt": "Preto Safira Metálico",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Portimao Blue Metallic",
+            "nome_pt": "Azul Portimão Metálico",
+            "hex": "#003366"
+          },
+          {
+            "nome": "Melbourne Red Metallic",
+            "nome_pt": "Vermelho Melbourne Metálico",
+            "hex": "#A0202E"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F30 (2012-2018)",
+        "ano": "2012",
+        "potencia": "184 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,F30%20(2012-2018)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,F30%20(2012-2018)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,F30%20(2012-2018)"
+        ],
+        "preco": "R$ 120.000 (Usado)",
+        "descricao": "A geração F30 marcou a transição para motores turbo em toda a linha, oferecendo mais torque e eficiência. O design ficou maior e mais luxuoso.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "27.5 kgfm",
+        "aceleracao": "7.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G20)",
+        "pontoChave": "Primeira geração da Série 3 a adotar motores turbo em todas as versões, abandonando os motores aspirados.",
+        "perfilUso": [
+          "Executivo",
+          "Performance",
+          "Eficiência",
+          "Prazer ao Dirigir",
+          "Urbano"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Estoril Blue",
+            "nome_pt": "Azul Estoril",
+            "hex": "#00539C"
+          },
+          {
+            "nome": "Mineral Grey Metallic",
+            "nome_pt": "Cinza Mineral Metálico",
+            "hex": "#4A4E54"
+          },
+          {
+            "nome": "Glacier Silver Metallic",
+            "nome_pt": "Prata Glacier Metálico",
+            "hex": "#A7B0B8"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E90 (2005-2011)",
+        "ano": "2005",
+        "potencia": "150 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E90%20(2005-2011)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E90%20(2005-2011)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E90%20(2005-2011)"
+        ],
+        "preco": "R$ 65.000 (Usado)",
+        "descricao": "A geração E90, com design de Chris Bangle, trouxe linhas mais modernas e foi a primeira a introduzir o sistema iDrive na Série 3.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "20.4 kgfm",
+        "aceleracao": "9.0s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F30)",
+        "pontoChave": "Introdução do controverso, mas inovador, sistema de infotainment iDrive na Série 3.",
+        "perfilUso": [
+          "Jovem",
+          "Entusiasta",
+          "Urbano",
+          "Design Moderno",
+          "Conforto"
+        ],
+        "cores": [
+          {
+            "nome": "Le Mans Blue",
+            "nome_pt": "Azul Le Mans",
+            "hex": "#003E7E"
+          },
+          {
+            "nome": "Sparkling Graphite Metallic",
+            "nome_pt": "Grafite Metálico",
+            "hex": "#505050"
+          },
+          {
+            "nome": "Titanium Silver Metallic",
+            "nome_pt": "Prata Titanium Metálico",
+            "hex": "#A7A8A9"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E46 (1998-2006)",
+        "ano": "1999",
+        "potencia": "150 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E46%20(1998-2006)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E46%20(1998-2006)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E46%20(1998-2006)"
+        ],
+        "preco": "R$ 45.000 (Usado)",
+        "descricao": "A aclamada geração E46, considerada por muitos entusiastas como o auge do design e da engenharia da Série 3, com seu motor de 6 cilindros em linha.",
+        "linkOficial": "#",
+        "cilindrada": "2.2L 6-cilindros",
+        "torque": "21.4 kgfm",
+        "aceleracao": "9.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E90)",
+        "pontoChave": "Considerada por muitos puristas o ápice do design e da dirigibilidade da Série 3, com distribuição de peso 50/50.",
+        "perfilUso": [
+          "Entusiasta",
+          "Clássico Cult",
+          "Prazer ao Dirigir",
+          "Projeto",
+          "Customização",
+          "6 cilindros"
+        ],
+        "cores": [
+          {
+            "nome": "Imola Red",
+            "nome_pt": "Vermelho Imola",
+            "hex": "#E60026"
+          },
+          {
+            "nome": "Topaz Blue Metallic",
+            "nome_pt": "Azul Topaz Metálico",
+            "hex": "#004B8D"
+          },
+          {
+            "nome": "Steel Grey Metallic",
+            "nome_pt": "Cinza Steel Metálico",
+            "hex": "#6C7074"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E36 (1990-1999)",
+        "ano": "1992",
+        "potencia": "150 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E36%20(1990-1999)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E36%20(1990-1999)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E36%20(1990-1999)"
+        ],
+        "preco": "R$ 30.000 (Usado)",
+        "descricao": "A geração E36 revolucionou com um design mais aerodinâmico e a introdução da suspensão traseira 'Z-axle', melhorando drasticamente a dirigibilidade.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 6-cilindros",
+        "torque": "19.4 kgfm",
+        "aceleracao": "9.8s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E46)",
+        "pontoChave": "Revolucionou o design da Série 3, abandonando as linhas quadradas por um visual mais moderno e aerodinâmico.",
+        "perfilUso": [
+          "Clássico",
+          "Jovem",
+          "Entusiasta",
+          "Projeto",
+          "Drift",
+          "Anos 90"
+        ],
+        "cores": [
+          {
+            "nome": "Dakar Yellow",
+            "nome_pt": "Amarelo Dakar",
+            "hex": "#F8D90F"
+          },
+          {
+            "nome": "Boston Green Metallic",
+            "nome_pt": "Verde Boston Metálico",
+            "hex": "#2E4D4C"
+          },
+          {
+            "nome": "Avus Blue Metallic",
+            "nome_pt": "Azul Avus Metálico",
+            "hex": "#0033A0"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E30 (1982-1994)",
+        "ano": "1985",
+        "potencia": "129 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E30%20(1982-1994)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E30%20(1982-1994)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E30%20(1982-1994)"
+        ],
+        "preco": "R$ 55.000 (Clássico)",
+        "descricao": "A icônica geração E30, um símbolo dos anos 80 e um favorito cult. Leve, ágil e com um design que definiu uma era. Foi a geração que consagrou o M3.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 6-cilindros",
+        "torque": "16.7 kgfm",
+        "aceleracao": "10.2s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E36)",
+        "pontoChave": "Geração que se tornou um ícone cultural dos anos 80 e solidificou a reputação da Série 3 como o 'carro definitivo de dirigir'.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Ícone Cultural",
+          "Entusiasta",
+          "Projeto",
+          "Leveza",
+          "Anos 80"
+        ],
+        "cores": [
+          {
+            "nome": "Zinnoberrot (Cinnabar Red)",
+            "nome_pt": "Vermelho Cinábrio",
+            "hex": "#A81C07"
+          },
+          {
+            "nome": "Lachssilber (Salmon Silver)",
+            "nome_pt": "Prata Salmão",
+            "hex": "#C0C0C0"
+          },
+          {
+            "nome": "Diamantschwarz (Diamond Black)",
+            "nome_pt": "Preto Diamante",
+            "hex": "#2E2E2E"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E21 (1975-1983)",
+        "ano": "1975",
+        "potencia": "109 cv",
+        "categoria": "Sedã",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E21%20(1975-1983)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E21%20(1975-1983)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20320i,E21%20(1975-1983)"
+        ],
+        "preco": "R$ 80.000 (Clássico de Coleção)",
+        "descricao": "A primeira de todas. A geração E21 inaugurou a lendária Série 3, substituindo a Série 02 e estabelecendo o conceito de um sedã esportivo compacto e premium.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "16.0 kgfm",
+        "aceleracao": "11.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E30)",
+        "pontoChave": "A origem de tudo. A primeira geração que deu início à linhagem da Série 3, com o cockpit voltado para o motorista.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Histórico",
+          "Origem",
+          "Puro",
+          "Anos 70"
+        ],
+        "cores": [
+          {
+            "nome": "Golf Yellow",
+            "nome_pt": "Amarelo Golf",
+            "hex": "#EAA221"
+          },
+          {
+            "nome": "Inka Orange",
+            "nome_pt": "Laranja Inka",
+            "hex": "#F37736"
+          },
+          {
+            "nome": "Verona Red",
+            "nome_pt": "Vermelho Verona",
+            "hex": "#9E2A2B"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M4 Coupé",
+    "versoes": [
+      {
+        "geracao": "G82/G83 (2020-Atual)",
+        "ano": "2024",
+        "potencia": "503 cv",
+        "categoria": "Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Coupé,G82/G83%20(2020-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Coupé,G82/G83%20(2020-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Coupé,G82/G83%20(2020-Atual)"
+        ],
+        "preco": "R$ 850.000",
+        "descricao": "A geração G82 do M4, conhecida por seu design arrojado e performance avassaladora. A expressão máxima da engenharia M em um coupé.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "66.3 kgfm",
+        "aceleracao": "3.9s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introduziu a controversa grade vertical e, pela primeira vez, a opção de tração integral M xDrive para o M4.",
+        "perfilUso": [
+          "Performance Extrema",
+          "Pista",
+          "Adrenalina",
+          "Tecnologia",
+          "Design Agressivo",
+          "Entusiasta"
+        ],
+        "vendidoBrasil": true,
+        "cores": [
+          {
+            "nome": "Sao Paulo Yellow",
+            "hex": "#DDE221"
+          },
+          {
+            "nome": "Isle of Man Green Metallic",
+            "nome_pt": "Verde Isle of Man Metálico",
+            "hex": "#2A5541"
+          },
+          {
+            "nome": "Toronto Red Metallic",
+            "nome_pt": "Vermelho Toronto Metálico",
+            "hex": "#C02C2A"
+          },
+          {
+            "nome": "Brooklyn Grey Metallic",
+            "nome_pt": "Cinza Brooklyn Metálico",
+            "hex": "#8C929A"
+          }
+        ],
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F82 (2014-2020)",
+        "ano": "2015",
+        "potencia": "425 cv",
+        "categoria": "Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Coupé,F82%20(2014-2020)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Coupé,F82%20(2014-2020)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Coupé,F82%20(2014-2020)"
+        ],
+        "preco": "R$ 400.000 (Usado)",
+        "descricao": "A primeira geração do M4 (F82), marcando a separação do M3 Coupé. Introduziu o motor biturbo na linha, oferecendo torque massivo e performance brutal.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "56.1 kgfm",
+        "aceleracao": "4.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G82)",
+        "pontoChave": "Primeiro modelo a usar o nome 'M4', separando-se do sedã M3 e marcando a transição para motores turbo na linha M3/M4.",
+        "perfilUso": [
+          "Performance",
+          "Pista",
+          "Prazer ao Dirigir",
+          "Turbo",
+          "Entusiasta",
+          "Torque"
+        ],
+        "cores": [
+          {
+            "nome": "Yas Marina Blue",
+            "nome_pt": "Azul Yas Marina",
+            "hex": "#3A8DCD"
+          },
+          {
+            "nome": "Austin Yellow",
+            "nome_pt": "Amarelo Austin",
+            "hex": "#E8B63A"
+          },
+          {
+            "nome": "Sakhir Orange",
+            "nome_pt": "Laranja Sakhir",
+            "hex": "#D94A2A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M2",
+    "versoes": [
+      {
+        "geracao": "G87 (2023-Atual)",
+        "ano": "2024",
+        "potencia": "453 cv",
+        "categoria": "Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2,G87%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2,G87%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2,G87%20(2023-Atual)"
+        ],
+        "preco": "R$ 617.950",
+        "descricao": "A nova geração (G87) do M2, mais potente e agressiva. Feito para os puristas que buscam a mais pura diversão ao volante com tração traseira.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "56.1 kgfm",
+        "aceleracao": "4.1s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Herda o motor S58 do M3/M4, tornando-se um 'mini-M4' com uma personalidade ainda mais ágil.",
+        "perfilUso": [
+          "Puro Prazer de Dirigir",
+          "Agilidade",
+          "Compacto Esportivo",
+          "Pista",
+          "Adrenalina",
+          "Entusiasta"
+        ],
+        "cores": [
+          {
+            "nome": "Zandvoort Blue",
+            "nome_pt": "Azul Zandvoort",
+            "hex": "#A1B5C4"
+          },
+          {
+            "nome": "Toronto Red Metallic",
+            "nome_pt": "Vermelho Toronto Metálico",
+            "hex": "#C02C2A"
+          },
+          {
+            "nome": "Black Sapphire Metallic",
+            "nome_pt": "Preto Safira Metálico",
+            "hex": "#0F111A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F87 (2016-2021)",
+        "ano": "2016",
+        "potencia": "365 cv",
+        "categoria": "Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2,F87%20(2016-2021)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2,F87%20(2016-2021)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2,F87%20(2016-2021)"
+        ],
+        "preco": "R$ 380.000 (Usado)",
+        "descricao": "A primeira geração (F87) que conquistou o mundo. Um carro compacto, ágil e com uma personalidade divertida que o tornou um clássico instantâneo.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Turbo",
+        "torque": "47.4 kgfm",
+        "aceleracao": "4.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G87)",
+        "pontoChave": "Considerado o sucessor espiritual do BMW 2002 Turbo e do M3 E30, focando na pura diversão de dirigir.",
+        "perfilUso": [
+          "Diversão",
+          "Agilidade",
+          "Clássico Moderno",
+          "Entusiasta",
+          "Compacto Esportivo",
+          "Prazer ao Dirigir"
+        ],
+        "cores": [
+          {
+            "nome": "Long Beach Blue",
+            "nome_pt": "Azul Long Beach",
+            "hex": "#007BA7"
+          },
+          {
+            "nome": "Sunset Orange",
+            "nome_pt": "Laranja Sunset",
+            "hex": "#E56717"
+          },
+          {
+            "nome": "Hockenheim Silver",
+            "nome_pt": "Prata Hockenheim",
+            "hex": "#C4CACE"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW i4",
+    "versoes": [
+      {
+        "geracao": "G26 (2021-Atual)",
+        "ano": "2024",
+        "potencia": "335 cv",
+        "categoria": "Elétrico / Gran Coupé",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i4,G26%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i4,G26%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i4,G26%20(2021-Atual)"
+        ],
+        "preco": "R$ 419.950",
+        "descricao": "O futuro da direção esportiva é elétrico. O i4 combina o design de um Gran Coupé com uma performance eletrizante e zero emissões.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "43.8 kgfm",
+        "aceleracao": "5.7s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Primeiro Gran Coupé totalmente elétrico da BMW, provando que performance e sustentabilidade podem andar juntas.",
+        "perfilUso": [
+          "Elétrico",
+          "Sustentabilidade",
+          "Tecnologia",
+          "Urbano",
+          "Silêncio",
+          "Design"
+        ],
+        "cores": [
+          {
+            "nome": "Sanremo Green Metallic",
+            "nome_pt": "Verde Sanremo Metálico",
+            "hex": "#3D554E"
+          },
+          {
+            "nome": "Aventurine Red Metallic",
+            "nome_pt": "Vermelho Aventurine Metálico",
+            "hex": "#753B3B"
+          },
+          {
+            "nome": "Frozen Portimao Blue",
+            "nome_pt": "Azul Portimão Fosco",
+            "hex": "#3A5F8A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW 7 Series",
+    "versoes": [
+      {
+        "geracao": "G70 (2022-Atual)",
+        "ano": "2024",
+        "potencia": "536 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,G70%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,G70%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,G70%20(2022-Atual)"
+        ],
+        "preco": "R$ 1.150.000",
+        "descricao": "O ápice do luxo e da inovação tecnológica. A geração G70 redefine a experiência de viajar na primeira classe com seu design imponente e interior futurista.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros + Elétrico",
+        "torque": "71.4 kgfm",
+        "aceleracao": "4.3s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introdução da 'Theatre Screen', uma tela de 31 polegadas para os passageiros traseiros, transformando o carro em um cinema particular.",
+        "perfilUso": [
+          "Luxo Extremo",
+          "Tecnologia de Ponta",
+          "Conforto Absoluto",
+          "Status",
+          "Viagem",
+          "Cinema Móvel"
+        ],
+        "cores": [
+          {
+            "nome": "Oxide Grey Metallic",
+            "nome_pt": "Cinza Oxide Metálico",
+            "hex": "#7C7C75"
+          },
+          {
+            "nome": "Tanzanite Blue II Metallic",
+            "nome_pt": "Azul Tanzanita II Metálico",
+            "hex": "#1E3155"
+          },
+          {
+            "nome": "Dravit Grey Metallic",
+            "nome_pt": "Cinza Dravit Metálico",
+            "hex": "#4B4D46"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "G11 (2015-2022)",
+        "ano": "2017",
+        "potencia": "326 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,G11%20(2015-2022)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,G11%20(2015-2022)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,G11%20(2015-2022)"
+        ],
+        "preco": "R$ 450.000 (Usado)",
+        "descricao": "A sexta geração, G11, foi um marco em construção leve, utilizando 'Carbon Core' (plástico reforçado com fibra de carbono) em sua estrutura para reduzir peso e aumentar a rigidez.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Turbo",
+        "torque": "45.9 kgfm",
+        "aceleracao": "5.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G70)",
+        "pontoChave": "Uso pioneiro de fibra de carbono na estrutura ('Carbon Core') para redução de peso em um sedã de luxo de produção em massa.",
+        "perfilUso": [
+          "Luxo",
+          "Tecnologia",
+          "Conforto",
+          "Executivo",
+          "Viagem",
+          "Inovação"
+        ],
+        "cores": [
+          {
+            "nome": "Cashmere Silver Metallic",
+            "nome_pt": "Prata Cashmere Metálico",
+            "hex": "#C3BBA6"
+          },
+          {
+            "nome": "Jatoba Brown Metallic",
+            "nome_pt": "Marrom Jatobá Metálico",
+            "hex": "#5A3A29"
+          },
+          {
+            "nome": "Imperial Blue Brilliant Effect",
+            "nome_pt": "Azul Imperial Efeito Brilhante",
+            "hex": "#002D68"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F01 (2008-2015)",
+        "ano": "2010",
+        "potencia": "326 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,F01%20(2008-2015)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,F01%20(2008-2015)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,F01%20(2008-2015)"
+        ],
+        "preco": "R$ 180.000 (Usado)",
+        "descricao": "A geração F01 retornou a um design mais conservador e elegante após a polêmica da E65, focando em refinar a tecnologia e o conforto.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "45.9 kgfm",
+        "aceleracao": "5.9s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G11)",
+        "pontoChave": "Primeira geração do Série 7 a oferecer um sistema de visão noturna com reconhecimento de pedestres.",
+        "perfilUso": [
+          "Luxo",
+          "Conforto",
+          "Executivo",
+          "Design Elegante"
+        ],
+        "cores": [
+          {
+            "nome": "Sophisto Grey Brilliant Effect",
+            "nome_pt": "Cinza Sophisto Efeito Brilhante",
+            "hex": "#3A3B3C"
+          },
+          {
+            "nome": "Milano Beige Metallic",
+            "nome_pt": "Bege Milano Metálico",
+            "hex": "#D2B48C"
+          },
+          {
+            "nome": "Deep Sea Blue Metallic",
+            "nome_pt": "Azul Deep Sea Metálico",
+            "hex": "#004B8D"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E65 (2001-2008)",
+        "ano": "2003",
+        "potencia": "325 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E65%20(2001-2008)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E65%20(2001-2008)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E65%20(2001-2008)"
+        ],
+        "preco": "R$ 85.000 (Usado)",
+        "descricao": "A revolucionária e controversa geração 'Bangle Butt'. Introduziu o sistema iDrive e uma linguagem de design radical que dividiu opiniões, mas definiu o futuro da marca.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8",
+        "torque": "45.9 kgfm",
+        "aceleracao": "6.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F01)",
+        "pontoChave": "Introduziu o primeiro sistema iDrive, que centralizou os controles do carro em uma única interface, uma revolução na época.",
+        "perfilUso": [
+          "Revolucionário",
+          "Design Polêmico",
+          "Tecnologia",
+          "Luxo",
+          "Conforto"
+        ],
+        "cores": [
+          {
+            "nome": "Orient Blue Metallic",
+            "nome_pt": "Azul Orient Metálico",
+            "hex": "#003865"
+          },
+          {
+            "nome": "Kalahari Beige Metallic",
+            "nome_pt": "Bege Kalahari Metálico",
+            "hex": "#C4A484"
+          },
+          {
+            "nome": "Sterling Grey Metallic",
+            "nome_pt": "Cinza Sterling Metálico",
+            "hex": "#949698"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E38 (1994-2001)",
+        "ano": "1998",
+        "potencia": "282 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E38%20(1994-2001)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E38%20(1994-2001)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E38%20(1994-2001)"
+        ],
+        "preco": "R$ 70.000 (Usado)",
+        "descricao": "A icônica geração E38, famosa por sua elegância atemporal e por estrelar em filmes de ação. Um símbolo de status e engenharia de ponta nos anos 90.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8",
+        "torque": "42.8 kgfm",
+        "aceleracao": "7.0s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E65)",
+        "pontoChave": "Primeiro carro europeu a oferecer navegação por satélite (GPS) integrada.",
+        "perfilUso": [
+          "Clássico",
+          "Luxo Atemporal",
+          "Status",
+          "Anos 90",
+          "Cinema",
+          "Conforto"
+        ],
+        "cores": [
+          {
+            "nome": "Oxford Green Metallic",
+            "nome_pt": "Verde Oxford Metálico",
+            "hex": "#00332B"
+          },
+          {
+            "nome": "Aspen Silver Metallic",
+            "nome_pt": "Prata Aspen Metálico",
+            "hex": "#C0C0C0"
+          },
+          {
+            "nome": "Cosmos Black Metallic",
+            "nome_pt": "Preto Cosmos Metálico",
+            "hex": "#1C1C1C"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E32 (1986-1994)",
+        "ano": "1990",
+        "potencia": "296 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E32%20(1986-1994)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E32%20(1986-1994)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E32%20(1986-1994)"
+        ],
+        "preco": "R$ 90.000 (Clássico)",
+        "descricao": "A geração E32 foi um salto tecnológico, introduzindo o primeiro motor V12 em um carro alemão desde a Segunda Guerra. Seu design com faróis duplos se tornou icônico.",
+        "linkOficial": "#",
+        "cilindrada": "5.0L V12",
+        "torque": "45.9 kgfm",
+        "aceleracao": "7.4s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E38)",
+        "pontoChave": "Primeiro carro alemão do pós-guerra a ser equipado com um motor V12, um marco de engenharia.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Engenharia",
+          "Luxo",
+          "V12",
+          "Status",
+          "Anos 80"
+        ],
+        "cores": [
+          {
+            "nome": "Royal Blue Metallic",
+            "nome_pt": "Azul Royal Metálico",
+            "hex": "#002366"
+          },
+          {
+            "nome": "Cirrus Blue Metallic",
+            "nome_pt": "Azul Cirrus Metálico",
+            "hex": "#A1B5C4"
+          },
+          {
+            "nome": "Malachite Green Metallic",
+            "nome_pt": "Verde Malaquita Metálico",
+            "hex": "#0BDA51"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E23 (1977-1986)",
+        "ano": "1980",
+        "potencia": "181 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E23%20(1977-1986)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E23%20(1977-1986)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%207%20Series,E23%20(1977-1986)"
+        ],
+        "preco": "R$ 100.000 (Clássico de Coleção)",
+        "descricao": "A primeira geração do Série 7. O E23 estabeleceu a BMW no segmento de sedãs de luxo, focando em performance e dirigibilidade, além de introduzir inovações como o computador de bordo.",
+        "linkOficial": "#",
+        "cilindrada": "3.2L 6-cilindros",
+        "torque": "27.0 kgfm",
+        "aceleracao": "9.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E32)",
+        "pontoChave": "A origem da linhagem Série 7, introduzindo o conceito de um sedã de luxo com foco no prazer de dirigir.",
+        "perfilUso": [
+          "Clássico",
+          "Histórico",
+          "Origem",
+          "Luxo",
+          "Anos 70"
+        ],
+        "cores": [
+          {
+            "nome": "Reseda Green Metallic",
+            "nome_pt": "Verde Reseda Metálico",
+            "hex": "#6C7D52"
+          },
+          {
+            "nome": "Topaz Brown Metallic",
+            "nome_pt": "Marrom Topaz Metálico",
+            "hex": "#735C42"
+          },
+          {
+            "nome": "Fjord Blue",
+            "nome_pt": "Azul Fjord",
+            "hex": "#4F666A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X1",
+    "versoes": [
+      {
+        "geracao": "U11/U12 (2022-Atual)",
+        "ano": "2024",
+        "potencia": "204 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,U11/U12%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,U11/U12%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,U11/U12%20(2022-Atual)"
+        ],
+        "preco": "R$ 350.950",
+        "descricao": "A nova geração do X1, com mais espaço, tecnologia e um design mais robusto. O SUV compacto perfeito para a cidade e além.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "30.6 kgfm",
+        "aceleracao": "7.6s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Adotou a nova linguagem de design da BMW, com interior moderno e o Curved Display.",
+        "perfilUso": [
+          "Urbano",
+          "Jovem",
+          "Família Pequena",
+          "Tecnologia",
+          "Eficiência",
+          "Moderno"
+        ],
+        "cores": [
+          {
+            "nome": "Cape York Green",
+            "nome_pt": "Verde Cape York",
+            "hex": "#6C7D52"
+          },
+          {
+            "nome": "Utah Orange",
+            "nome_pt": "Laranja Utah",
+            "hex": "#FF7F50"
+          },
+          {
+            "nome": "Blue Bay Lagoon",
+            "nome_pt": "Azul Blue Bay Lagoon",
+            "hex": "#0077BE"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F48 (2015-2022)",
+        "ano": "2017",
+        "potencia": "192 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,F48%20(2015-2022)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,F48%20(2015-2022)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,F48%20(2015-2022)"
+        ],
+        "preco": "R$ 160.000 (Usado)",
+        "descricao": "A segunda geração do X1 marcou uma grande mudança, adotando uma plataforma de tração dianteira para oferecer mais espaço interno e praticidade.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "28.5 kgfm",
+        "aceleracao": "7.7s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração U11)",
+        "pontoChave": "Mudança para a plataforma de tração dianteira, priorizando espaço interno e eficiência.",
+        "perfilUso": [
+          "Urbano",
+          "Praticidade",
+          "Espaço Interno",
+          "Família",
+          "Eficiência"
+        ],
+        "cores": [
+          {
+            "nome": "Mediterranean Blue",
+            "nome_pt": "Azul Mediterrâneo",
+            "hex": "#0067A5"
+          },
+          {
+            "nome": "Sparkling Brown",
+            "nome_pt": "Marrom Sparkling",
+            "hex": "#5D463D"
+          },
+          {
+            "nome": "Platinum Silver",
+            "nome_pt": "Prata Platinum",
+            "hex": "#C9C0BB"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E84 (2009-2015)",
+        "ano": "2010",
+        "potencia": "150 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,E84%20(2009-2015)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,E84%20(2009-2015)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X1,E84%20(2009-2015)"
+        ],
+        "preco": "R$ 75.000 (Usado)",
+        "descricao": "A primeira geração (E84) do X1, baseada na plataforma do Série 3, oferecia uma dirigibilidade esportiva única para um SUV compacto, com tração traseira.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "20.4 kgfm",
+        "aceleracao": "10.4s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F48)",
+        "pontoChave": "Um dos últimos SUVs compactos a oferecer tração traseira como padrão, priorizando a dirigibilidade.",
+        "perfilUso": [
+          "Prazer ao Dirigir",
+          "Urbano",
+          "Jovem",
+          "Tração Traseira",
+          "Dirigibilidade"
+        ],
+        "cores": [
+          {
+            "nome": "Marrakesh Brown",
+            "nome_pt": "Marrom Marrakesh",
+            "hex": "#8B4513"
+          },
+          {
+            "nome": "Vermilion Red",
+            "nome_pt": "Vermelho Vermilion",
+            "hex": "#E34234"
+          },
+          {
+            "nome": "Deep Sea Blue",
+            "nome_pt": "Azul Deep Sea",
+            "hex": "#004B8D"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW Z4",
+    "versoes": [
+      {
+        "geracao": "G29 (2018-Atual)",
+        "ano": "2024",
+        "potencia": "382 cv",
+        "categoria": "Roadster / Conversível",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,G29%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,G29%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,G29%20(2018-Atual)"
+        ],
+        "preco": "R$ 509.950",
+        "descricao": "A geração atual (G29) do Z4, que retorna às origens com um teto de lona e uma dirigibilidade focada no prazer. Um roadster clássico com tecnologia moderna.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "51 kgfm",
+        "aceleracao": "4.5s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Desenvolvido em parceria com a Toyota (que o lançou como Supra), marcando uma colaboração histórica.",
+        "perfilUso": [
+          "Conversível",
+          "Roadster",
+          "Prazer ao Dirigir",
+          "Fim de Semana",
+          "Performance",
+          "Design"
+        ],
+        "cores": [
+          {
+            "nome": "San Francisco Red",
+            "nome_pt": "Vermelho San Francisco",
+            "hex": "#C41E3A"
+          },
+          {
+            "nome": "Misano Blue",
+            "nome_pt": "Azul Misano",
+            "hex": "#0066CC"
+          },
+          {
+            "nome": "Frozen Grey II",
+            "nome_pt": "Cinza Frozen II",
+            "hex": "#A9A9A9"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E89 (2009-2016)",
+        "ano": "2010",
+        "potencia": "306 cv",
+        "categoria": "Roadster / Conversível",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,E89%20(2009-2016)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,E89%20(2009-2016)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,E89%20(2009-2016)"
+        ],
+        "preco": "R$ 200.000 (Usado)",
+        "descricao": "A segunda geração (E89) do Z4, que trocou a capota de lona por um teto rígido retrátil, oferecendo mais conforto e segurança. Manteve o design elegante e a performance esportiva.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "40.8 kgfm",
+        "aceleracao": "5.1s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G29)",
+        "pontoChave": "Primeira e única geração do Z4 a utilizar um teto rígido retrátil, combinando a experiência de um coupé e um conversível.",
+        "perfilUso": [
+          "Conversível",
+          "Conforto",
+          "Viagem",
+          "Design Elegante",
+          "Teto Rígido"
+        ],
+        "cores": [
+          {
+            "nome": "Atacama Yellow",
+            "nome_pt": "Amarelo Atacama",
+            "hex": "#FFD700"
+          },
+          {
+            "nome": "Deep Sea Blue",
+            "nome_pt": "Azul Deep Sea",
+            "hex": "#004B8D"
+          },
+          {
+            "nome": "Orion Silver",
+            "nome_pt": "Prata Orion",
+            "hex": "#B4B8B8"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E85 (2002-2008)",
+        "ano": "2004",
+        "potencia": "231 cv",
+        "categoria": "Roadster / Conversível",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,E85%20(2002-2008)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,E85%20(2002-2008)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z4,E85%20(2002-2008)"
+        ],
+        "preco": "R$ 150.000 (Usado)",
+        "descricao": "A primeira geração (E85) do Z4, com seu design arrojado 'flame surfacing' e um motor 6 cilindros aspirado que proporciona uma experiência de condução pura.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "30.6 kgfm",
+        "aceleracao": "5.9s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E89)",
+        "pontoChave": "Famoso pelo design 'Flame Surfacing' de Chris Bangle, com linhas ousadas e superfícies complexas.",
+        "perfilUso": [
+          "Roadster",
+          "Puro",
+          "Entusiasta",
+          "Design Ousado",
+          "6 cilindros Aspirado"
+        ],
+        "cores": [
+          {
+            "nome": "Phoenix Yellow",
+            "nome_pt": "Amarelo Phoenix",
+            "hex": "#E49B0F"
+          },
+          {
+            "nome": "Laguna Seca Blue",
+            "nome_pt": "Azul Laguna Seca",
+            "hex": "#00688B"
+          },
+          {
+            "nome": "Sterling Grey",
+            "nome_pt": "Cinza Sterling",
+            "hex": "#949698"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW iX",
+    "versoes": [
+      {
+        "geracao": "iX M60 (2022-Atual)",
+        "ano": "2024",
+        "potencia": "619 cv",
+        "categoria": "Elétrico / SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20M60%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20M60%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20M60%20(2022-Atual)"
+        ],
+        "preco": "R$ 1.101.950",
+        "descricao": "A expressão máxima de performance na linha iX. A versão M60 combina o luxo e a tecnologia do iX com a aceleração brutal e a dinâmica de um autêntico modelo M.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "112.2 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Performance de supercarro em um SUV elétrico, com mais de 110 kgfm de torque instantâneo.",
+        "perfilUso": [
+          "Elétrico",
+          "Performance Extrema",
+          "Luxo",
+          "Tecnologia de Ponta",
+          "Família",
+          "Exclusividade"
+        ],
+        "cores": [
+          {
+            "nome": "Storm Bay Metallic",
+            "nome_pt": "Cinza Storm Bay Metálico",
+            "hex": "#6E7F80"
+          },
+          {
+            "nome": "Aventurine Red Metallic",
+            "nome_pt": "Vermelho Aventurine Metálico",
+            "hex": "#753B3B"
+          },
+          {
+            "nome": "Phytonic Blue Metallic",
+            "nome_pt": "Azul Phytonic Metálico",
+            "hex": "#004E98"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "iX xDrive50 (2021-Atual)",
+        "ano": "2024",
+        "potencia": "523 cv",
+        "categoria": "Elétrico / SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20xDrive50%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20xDrive50%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20xDrive50%20(2021-Atual)"
+        ],
+        "preco": "R$ 889.950",
+        "descricao": "A versão que equilibra performance e autonomia. O xDrive50 oferece uma aceleração impressionante e alcance para longas viagens, sendo a escolha ideal para o uso diário e viagens.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "78.0 kgfm",
+        "aceleracao": "4.6s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "O equilíbrio ideal entre alta performance e grande autonomia, com mais de 500 km (Inmetro).",
+        "perfilUso": [
+          "Elétrico",
+          "Família",
+          "Viagem",
+          "Luxo",
+          "Tecnologia",
+          "Sustentabilidade",
+          "Autonomia"
+        ],
+        "cores": [
+          {
+            "nome": "Blue Ridge Mountain",
+            "nome_pt": "Azul Blue Ridge Mountain",
+            "hex": "#5D767E"
+          },
+          {
+            "nome": "Sophisto Grey",
+            "nome_pt": "Cinza Sophisto",
+            "hex": "#3A3B3C"
+          },
+          {
+            "nome": "Mineral White",
+            "nome_pt": "Branco Mineral",
+            "hex": "#F0EAD6"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "iX xDrive40 (2021-Atual)",
+        "ano": "2024",
+        "potencia": "326 cv",
+        "categoria": "Elétrico / SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20xDrive40%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20xDrive40%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX,iX%20xDrive40%20(2021-Atual)"
+        ],
+        "preco": "R$ 699.950",
+        "descricao": "A porta de entrada para o futuro da mobilidade BMW. O xDrive40 oferece todo o design e tecnologia do iX com foco na eficiência para o uso urbano e diário.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "64.2 kgfm",
+        "aceleracao": "6.1s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "A versão de entrada que já oferece o design futurista e o interior luxuoso característicos do iX.",
+        "perfilUso": [
+          "Elétrico",
+          "Urbano",
+          "Família",
+          "Tecnologia",
+          "Design",
+          "Sustentabilidade"
+        ],
+        "cores": [
+          {
+            "nome": "Alpine White",
+            "nome_pt": "Branco Alpino",
+            "hex": "#F0F2F5"
+          },
+          {
+            "nome": "Black Sapphire",
+            "nome_pt": "Preto Safira",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M5",
+    "versoes": [
+      {
+        "geracao": "G90 (2024-Atual)",
+        "ano": "2026",
+        "potencia": "717 cv",
+        "categoria": "Sedã / Híbrido / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,G90%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,G90%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,G90%20(2024-Atual)"
+        ],
+        "preco": "R$ 1.300.000 (Estimado)",
+        "descricao": "A mais nova e revolucionária geração do M5. O G90 adota um sistema híbrido plug-in, combinando um motor V8 biturbo com um motor elétrico para entregar a maior potência da história do modelo.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo + Elétrico",
+        "torque": "102 kgfm",
+        "aceleracao": "3.5s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "A primeira geração do M5 a utilizar um sistema híbrido, marcando uma nova era de performance eletrificada.",
+        "perfilUso": [
+          "Híbrido",
+          "Performance Extrema",
+          "Tecnologia de Ponta",
+          "Futuro",
+          "Exclusividade"
+        ],
+        "cores": [
+          {
+            "nome": "Isle of Man Green",
+            "nome_pt": "Verde Isle of Man",
+            "hex": "#2A5541"
+          },
+          {
+            "nome": "Fire Red",
+            "nome_pt": "Vermelho Fire",
+            "hex": "#B22222"
+          },
+          {
+            "nome": "Frozen Deep Grey",
+            "nome_pt": "Cinza Deep Fosco",
+            "hex": "#555555"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F10 (2011-2017)",
+        "ano": "2013",
+        "potencia": "560 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,F10%20(2011-2017)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,F10%20(2011-2017)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,F10%20(2011-2017)"
+        ],
+        "preco": "R$ 350.000 (Usado)",
+        "descricao": "A geração F10 marcou o retorno do motor V8, mas desta vez biturbo, e introduziu a transmissão de dupla embreagem, oferecendo trocas de marcha ultrarrápidas.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "69.3 kgfm",
+        "aceleracao": "4.4s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F90)",
+        "pontoChave": "Retorno ao motor V8, agora com tecnologia biturbo, e introdução da transmissão de dupla embreagem (DCT).",
+        "perfilUso": [
+          "Performance",
+          "Executivo",
+          "Torque",
+          "Tecnologia",
+          "Conforto"
+        ],
+        "cores": [
+          {
+            "nome": "Monte Carlo Blue",
+            "nome_pt": "Azul Monte Carlo",
+            "hex": "#0066CC"
+          },
+          {
+            "nome": "Sakhir Orange",
+            "nome_pt": "Laranja Sakhir",
+            "hex": "#D94A2A"
+          },
+          {
+            "nome": "Silverstone Metallic",
+            "nome_pt": "Prata Silverstone Metálico",
+            "hex": "#C0C0C0"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E60 (2005-2010)",
+        "ano": "2006",
+        "potencia": "500 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E60%20(2005-2010)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E60%20(2005-2010)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E60%20(2005-2010)"
+        ],
+        "preco": "R$ 280.000 (Usado)",
+        "descricao": "A única geração do M5 equipada com um motor V10 aspirado, derivado da Fórmula 1. Um monstro tecnológico famoso por seu som agudo e performance visceral.",
+        "linkOficial": "#",
+        "cilindrada": "5.0L V10 Aspirado",
+        "torque": "53 kgfm",
+        "aceleracao": "4.7s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F10)",
+        "pontoChave": "O único sedã de produção em massa da história com um motor V10, um marco da engenharia automotiva.",
+        "perfilUso": [
+          "Entusiasta",
+          "Exótico",
+          "Som do Motor",
+          "V10",
+          "Clássico Moderno",
+          "Adrenalina"
+        ],
+        "cores": [
+          {
+            "nome": "Interlagos Blue",
+            "nome_pt": "Azul Interlagos",
+            "hex": "#002FA7"
+          },
+          {
+            "nome": "Indianapolis Red",
+            "nome_pt": "Vermelho Indianapolis",
+            "hex": "#B82121"
+          },
+          {
+            "nome": "Sepang Bronze",
+            "nome_pt": "Bronze Sepang",
+            "hex": "#A95C48"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E39 (1998-2003)",
+        "ano": "2000",
+        "potencia": "400 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E39%20(1998-2003)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E39%20(1998-2003)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E39%20(1998-2003)"
+        ],
+        "preco": "R$ 200.000 (Usado)",
+        "descricao": "A lendária geração E39, para muitos o melhor M5 já feito. O equilíbrio perfeito entre design, performance do motor V8 aspirado e dirigibilidade.",
+        "linkOficial": "#",
+        "cilindrada": "4.9L V8 Aspirado",
+        "torque": "51 kgfm",
+        "aceleracao": "4.8s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E60)",
+        "pontoChave": "Considerado o auge dos sedãs analógicos, com um motor V8 aspirado e câmbio manual de 6 marchas.",
+        "perfilUso": [
+          "Clássico Cult",
+          "Purista",
+          "Prazer ao Dirigir",
+          "V8 Aspirado",
+          "Entusiasta",
+          "Analógico"
+        ],
+        "cores": [
+          {
+            "nome": "Le Mans Blue",
+            "nome_pt": "Azul Le Mans",
+            "hex": "#003E7E"
+          },
+          {
+            "nome": "Carbon Black",
+            "nome_pt": "Preto Carbono",
+            "hex": "#141414"
+          },
+          {
+            "nome": "Titanium Silver",
+            "nome_pt": "Prata Titanium",
+            "hex": "#A7A8A9"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E34 (1989-1995)",
+        "ano": "1992",
+        "potencia": "311 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E34%20(1989-1995)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E34%20(1989-1995)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E34%20(1989-1995)"
+        ],
+        "preco": "R$ 180.000 (Clássico)",
+        "descricao": "A segunda geração do M5, o E34, foi o último a ser montado à mão. Manteve o motor de 6 cilindros em linha, mas com mais potência e refinamento.",
+        "linkOficial": "#",
+        "cilindrada": "3.6L 6-cilindros",
+        "torque": "36.7 kgfm",
+        "aceleracao": "6.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E39)",
+        "pontoChave": "O último M5 montado à mão, um verdadeiro clássico que também teve uma rara versão Touring (perua).",
+        "perfilUso": [
+          "Clássico",
+          "Artesanal",
+          "Entusiasta",
+          "Anos 90",
+          "Raro"
+        ],
+        "cores": [
+          {
+            "nome": "Daytona Violet",
+            "nome_pt": "Violeta Daytona",
+            "hex": "#5D3F6A"
+          },
+          {
+            "nome": "Avus Blue",
+            "nome_pt": "Azul Avus",
+            "hex": "#0033A0"
+          },
+          {
+            "nome": "Brilliant Red",
+            "nome_pt": "Vermelho Brilhante",
+            "hex": "#FF0000"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Europa",
+          "América do Norte"
+        ]
+      },
+      {
+        "geracao": "E28 (1985-1988)",
+        "ano": "1986",
+        "potencia": "282 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E28%20(1985-1988)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E28%20(1985-1988)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5,E28%20(1985-1988)"
+        ],
+        "preco": "R$ 250.000 (Clássico de Coleção)",
+        "descricao": "O M5 original. O E28 pegou o motor do supercarro M1 e o colocou em um sedã de luxo, criando o conceito de 'super-sedã' e o carro de produção em série mais rápido de sua época.",
+        "linkOficial": "#",
+        "cilindrada": "3.5L 6-cilindros",
+        "torque": "34.7 kgfm",
+        "aceleracao": "6.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E34)",
+        "pontoChave": "O M5 que deu início a tudo, utilizando o lendário motor M88 do supercarro BMW M1.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Histórico",
+          "Origem",
+          "Super Sedã",
+          "Raro"
+        ],
+        "cores": [
+          {
+            "nome": "Malachite Green",
+            "nome_pt": "Verde Malaquita",
+            "hex": "#0BDA51"
+          },
+          {
+            "nome": "Diamond Black",
+            "nome_pt": "Preto Diamante",
+            "hex": "#2E2E2E"
+          },
+          {
+            "nome": "Salmon Silver",
+            "nome_pt": "Prata Salmão",
+            "hex": "#C0C0C0"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Europa",
+          "América do Norte"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW 8 Series",
+    "versoes": [
+      {
+        "geracao": "G14/G15/G16 (2018-Atual)",
+        "ano": "2024",
+        "potencia": "335 cv",
+        "categoria": "Coupé de 4 portas",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%208%20Series,G14/G15/G16%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%208%20Series,G14/G15/G16%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%208%20Series,G14/G15/G16%20(2018-Atual)"
+        ],
+        "preco": "R$ 795.950",
+        "descricao": "Design esportivo e luxo exclusivo em quatro portas. O Série 8 Gran Coupé é uma obra de arte sobre rodas.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "51 kgfm",
+        "aceleracao": "5.2s (0-100 km/h)",
+        "statusProducao": "Disponível sob encomenda no Brasil",
+        "pontoChave": "Posicionado como o auge do luxo e esportividade da BMW, combinando o melhor de um coupé e um sedã.",
+        "perfilUso": [
+          "Luxo Extremo",
+          "Design",
+          "Exclusividade",
+          "Viagem",
+          "Performance",
+          "Status"
+        ],
+        "cores": [
+          {
+            "nome": "Dravit Grey",
+            "nome_pt": "Cinza Dravit",
+            "hex": "#4B4D46"
+          },
+          {
+            "nome": "Tanzanite Blue II",
+            "nome_pt": "Azul Tanzanita II",
+            "hex": "#1E3155"
+          },
+          {
+            "nome": "Aventurine Red",
+            "nome_pt": "Vermelho Aventurine",
+            "hex": "#753B3B"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "América do Norte",
+          "Europa",
+          "Ásia"
+        ]
+      },
+      {
+        "geracao": "E31 (1989-1999)",
+        "ano": "1995",
+        "potencia": "296 cv",
+        "categoria": "Coupé de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%208%20Series,E31%20(1989-1999)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%208%20Series,E31%20(1989-1999)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%208%20Series,E31%20(1989-1999)"
+        ],
+        "preco": "R$ 250.000 (Clássico)",
+        "descricao": "A primeira e lendária geração do Série 8. Um grand tourer de luxo conhecido por seu design futurista, faróis escamoteáveis e por ser o primeiro carro de rua a conectar um motor V12 a um câmbio manual de 6 marchas.",
+        "linkOficial": "#",
+        "cilindrada": "5.0L V12",
+        "torque": "45.9 kgfm",
+        "aceleracao": "6.8s (0-100 km/h)",
+        "statusProducao": "Descontinuado (hiato até a geração G14/G15/G16)",
+        "pontoChave": "Famoso por seus faróis escamoteáveis e por ser um dos carros tecnologicamente mais avançados de sua época.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Design Futurista",
+          "Anos 90",
+          "Exclusividade",
+          "V12",
+          "Farol Escamoteável"
+        ],
+        "cores": [
+          {
+            "nome": "Calypso Red",
+            "nome_pt": "Vermelho Calypso",
+            "hex": "#B22222"
+          },
+          {
+            "nome": "Lagoon Green",
+            "nome_pt": "Verde Lagoon",
+            "hex": "#006A4E"
+          },
+          {
+            "nome": "Mauritius Blue",
+            "nome_pt": "Azul Mauritius",
+            "hex": "#00539C"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Europa",
+          "América do Norte",
+          "Japão"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X3",
+    "versoes": [
+      {
+        "geracao": "G45 (2024-Atual)",
+        "ano": "2026",
+        "potencia": "255 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,G45%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,G45%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,G45%20(2024-Atual)"
+        ],
+        "preco": "R$ 480.000 (Estimado)",
+        "descricao": "A mais nova geração do X3, com um design completamente novo, interior minimalista com o BMW Curved Display e foco em motorizações híbridas-leve e plug-in.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Híbrido-Leve",
+        "torque": "40.8 kgfm",
+        "aceleracao": "6.7s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Design exterior renovado e interior focado no novo BMW Operating System 9 com QuickSelect.",
+        "perfilUso": [
+          "Família",
+          "Moderno",
+          "Tecnologia",
+          "Urbano",
+          "Viagem",
+          "Eficiência"
+        ],
+        "cores": [
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          },
+          {
+            "nome": "Black Sapphire",
+            "nome_pt": "Preto Safira",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Sparkling Copper Grey",
+            "nome_pt": "Cinza Cobre Sparkling",
+            "hex": "#8C7853"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "G01 (2017-Atual)",
+        "ano": "2024",
+        "potencia": "248 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,G01%20(2017-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,G01%20(2017-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,G01%20(2017-Atual)"
+        ],
+        "preco": "R$ 450.000",
+        "descricao": "O equilíbrio perfeito entre dinamismo, conforto e eficiência. O BMW X3 é o SUV versátil para todas as aventuras.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "35.7 kgfm",
+        "aceleracao": "6.6s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G45)",
+        "pontoChave": "Um dos SUVs mais vendidos da marca, conhecido por sua dirigibilidade esportiva e praticidade.",
+        "perfilUso": [
+          "Família",
+          "Versatilidade",
+          "Prazer ao Dirigir",
+          "Urbano",
+          "Viagem"
+        ],
+        "cores": [
+          {
+            "nome": "Carbon Black",
+            "nome_pt": "Preto Carbono",
+            "hex": "#141414"
+          },
+          {
+            "nome": "Sophisto Grey",
+            "nome_pt": "Cinza Sophisto",
+            "hex": "#3A3B3C"
+          },
+          {
+            "nome": "Glacier Silver",
+            "nome_pt": "Prata Glacier",
+            "hex": "#A7B0B8"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F25 (2010-2017)",
+        "ano": "2015",
+        "potencia": "245 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,F25%20(2010-2017)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,F25%20(2010-2017)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,F25%20(2010-2017)"
+        ],
+        "preco": "R$ 150.000 (Usado)",
+        "descricao": "A segunda geração do X3 cresceu em tamanho, aproximando-se do X5 original, e focou em mais conforto e eficiência com a introdução de motores turbo mais modernos.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "35.7 kgfm",
+        "aceleracao": "6.7s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G01)",
+        "pontoChave": "Cresceu significativamente em tamanho e introduziu a transmissão automática de 8 marchas, um marco em eficiência.",
+        "perfilUso": [
+          "Família",
+          "Conforto",
+          "Espaço",
+          "Eficiência",
+          "Viagem"
+        ],
+        "cores": [
+          {
+            "nome": "Deep Sea Blue",
+            "nome_pt": "Azul Deep Sea",
+            "hex": "#004B8D"
+          },
+          {
+            "nome": "Vermilion Red",
+            "nome_pt": "Vermelho Vermilion",
+            "hex": "#E34234"
+          },
+          {
+            "nome": "Space Grey",
+            "nome_pt": "Cinza Space",
+            "hex": "#808285"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E83 (2003-2010)",
+        "ano": "2005",
+        "potencia": "228 cv",
+        "categoria": "SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,E83%20(2003-2010)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,E83%20(2003-2010)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3,E83%20(2003-2010)"
+        ],
+        "preco": "R$ 55.000 (Usado)",
+        "descricao": "A primeira geração (E83) do X3, que trouxe a versatilidade de um SUV com a agilidade característica da BMW para um segmento mais compacto.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "30.6 kgfm",
+        "aceleracao": "8.1s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F25)",
+        "pontoChave": "Pioneiro no segmento de SUVs compactos de luxo, estabelecendo um novo nicho de mercado.",
+        "perfilUso": [
+          "Urbano",
+          "Dirigibilidade",
+          "Compacto",
+          "Jovem"
+        ],
+        "cores": [
+          {
+            "nome": "Titanium Silver",
+            "nome_pt": "Prata Titanium",
+            "hex": "#A7A8A9"
+          },
+          {
+            "nome": "Black Sapphire",
+            "nome_pt": "Preto Safira",
+            "hex": "#0F111A"
+          },
+          {
+            "nome": "Monaco Blue",
+            "nome_pt": "Azul Monaco",
+            "hex": "#002D62"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW 5 Series",
+    "versoes": [
+      {
+        "geracao": "G60 (2023-Atual)",
+        "ano": "2024",
+        "potencia": "255 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,G60%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,G60%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,G60%20(2023-Atual)"
+        ],
+        "preco": "R$ 480.000",
+        "descricao": "A nova geração (G60) do sedã executivo que define o padrão. Combina tecnologia de ponta, design atlético e conforto supremo.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "40.8 kgfm",
+        "aceleracao": "6.0s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Primeira geração a oferecer uma versão totalmente elétrica, o BMW i5, junto com as opções a combustão.",
+        "perfilUso": [
+          "Executivo",
+          "Tecnologia de Ponta",
+          "Luxo",
+          "Conforto",
+          "Design Moderno",
+          "Sustentabilidade"
+        ],
+        "cores": [
+          {
+            "nome": "Cape York Green",
+            "nome_pt": "Verde Cape York",
+            "hex": "#6C7D52"
+          },
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          },
+          {
+            "nome": "Oxide Grey",
+            "nome_pt": "Cinza Oxide",
+            "hex": "#7C7C75"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "G30 (2017-2023)",
+        "ano": "2020",
+        "potencia": "252 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,G30%20(2017-2023)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,G30%20(2017-2023)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,G30%20(2017-2023)"
+        ],
+        "preco": "R$ 350.000 (Usado)",
+        "descricao": "A sétima geração, G30, focou em tecnologia semi-autônoma e conectividade, com um design mais leve e aerodinâmico, compartilhando a plataforma com o Série 7.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "35.7 kgfm",
+        "aceleracao": "6.2s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G60)",
+        "pontoChave": "Introduziu sistemas avançados de assistência ao motorista, permitindo condução semi-autônoma em certas condições.",
+        "perfilUso": [
+          "Executivo",
+          "Tecnologia",
+          "Conforto",
+          "Viagem",
+          "Segurança"
+        ],
+        "cores": [
+          {
+            "nome": "Bluestone Metallic",
+            "nome_pt": "Cinza Bluestone Metálico",
+            "hex": "#6A7B80"
+          },
+          {
+            "nome": "Jatoba Metallic",
+            "nome_pt": "Marrom Jatobá Metálico",
+            "hex": "#5A3A29"
+          },
+          {
+            "nome": "Imperial Blue",
+            "nome_pt": "Azul Imperial",
+            "hex": "#002D68"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F10 (2010-2017)",
+        "ano": "2014",
+        "potencia": "245 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,F10%20(2010-2017)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,F10%20(2010-2017)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,F10%20(2010-2017)"
+        ],
+        "preco": "R$ 180.000 (Usado)",
+        "descricao": "A geração F10 marcou um retorno a um design mais conservador e elegante, com um grande salto em conforto e tecnologia interior.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "35.7 kgfm",
+        "aceleracao": "6.3s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G30)",
+        "pontoChave": "Primeira geração a oferecer uma versão híbrida, o ActiveHybrid 5, e a reintroduzir um motor de 4 cilindros na linha.",
+        "perfilUso": [
+          "Executivo",
+          "Conforto",
+          "Design Elegante",
+          "Eficiência"
+        ],
+        "cores": [
+          {
+            "nome": "Cashmere Silver",
+            "nome_pt": "Prata Cashmere",
+            "hex": "#C3BBA6"
+          },
+          {
+            "nome": "Space Grey",
+            "nome_pt": "Cinza Space",
+            "hex": "#808285"
+          },
+          {
+            "nome": "Deep Sea Blue",
+            "nome_pt": "Azul Deep Sea",
+            "hex": "#004B8D"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E60 (2003-2010)",
+        "ano": "2008",
+        "potencia": "272 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E60%20(2003-2010)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E60%20(2003-2010)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E60%20(2003-2010)"
+        ],
+        "preco": "R$ 90.000 (Usado)",
+        "descricao": "Com o design controverso de Chris Bangle, a geração E60 foi uma revolução tecnológica, popularizando o sistema iDrive e introduzindo o Head-Up Display.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "32.1 kgfm",
+        "aceleracao": "6.6s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F10)",
+        "pontoChave": "Design 'flame surfacing' radical e a introdução do icônico M5 com motor V10.",
+        "perfilUso": [
+          "Design Polêmico",
+          "Tecnologia",
+          "Conforto",
+          "Performance"
+        ],
+        "cores": [
+          {
+            "nome": "Silver Grey Metallic",
+            "nome_pt": "Cinza Prata Metálico",
+            "hex": "#A1A1A1"
+          },
+          {
+            "nome": "Orient Blue",
+            "nome_pt": "Azul Orient",
+            "hex": "#003865"
+          },
+          {
+            "nome": "Amethyst Grey",
+            "nome_pt": "Cinza Ametista",
+            "hex": "#9966CC"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E39 (1995-2003)",
+        "ano": "2000",
+        "potencia": "193 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E39%20(1995-2003)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E39%20(1995-2003)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E39%20(1995-2003)"
+        ],
+        "preco": "R$ 50.000 (Usado)",
+        "descricao": "A lendária geração E39, amplamente considerada uma das melhores já construídas. Famosa por seu design atemporal, qualidade de construção e equilíbrio dinâmico perfeito.",
+        "linkOficial": "#",
+        "cilindrada": "2.8L 6-cilindros",
+        "torque": "28.6 kgfm",
+        "aceleracao": "7.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E60)",
+        "pontoChave": "Introduziu os icônicos faróis 'Angel Eyes', que se tornaram uma assinatura de design da BMW por anos.",
+        "perfilUso": [
+          "Clássico Cult",
+          "Design Atemporal",
+          "Qualidade",
+          "Prazer ao Dirigir",
+          "Entusiasta"
+        ],
+        "cores": [
+          {
+            "nome": "Oxford Green",
+            "nome_pt": "Verde Oxford",
+            "hex": "#00332B"
+          },
+          {
+            "nome": "Titanium Silver",
+            "nome_pt": "Prata Titanium",
+            "hex": "#A7A8A9"
+          },
+          {
+            "nome": "Royal Red",
+            "nome_pt": "Vermelho Royal",
+            "hex": "#CA2C34"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E34 (1988-1996)",
+        "ano": "1994",
+        "potencia": "211 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E34%20(1988-1996)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E34%20(1988-1996)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E34%20(1988-1996)"
+        ],
+        "preco": "R$ 60.000 (Clássico)",
+        "descricao": "A geração E34 foi um grande passo em modernidade e segurança, sendo a primeira a oferecer tração integral (AWD) e uma versão Touring (perua).",
+        "linkOficial": "#",
+        "cilindrada": "2.5L 6-cilindros",
+        "torque": "25.5 kgfm",
+        "aceleracao": "8.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E39)",
+        "pontoChave": "Primeira geração do Série 5 a introduzir um motor V8 e uma variante com tração nas quatro rodas.",
+        "perfilUso": [
+          "Clássico",
+          "Robustez",
+          "Anos 90",
+          "Conforto"
+        ],
+        "cores": [
+          {
+            "nome": "Diamond Black",
+            "nome_pt": "Preto Diamante",
+            "hex": "#2E2E2E"
+          },
+          {
+            "nome": "Glacier Blue",
+            "nome_pt": "Azul Glacier",
+            "hex": "#7F9F9F"
+          },
+          {
+            "nome": "Calypso Red",
+            "nome_pt": "Vermelho Calypso",
+            "hex": "#B22222"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E28 (1981-1988)",
+        "ano": "1986",
+        "potencia": "184 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E28%20(1981-1988)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E28%20(1981-1988)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E28%20(1981-1988)"
+        ],
+        "preco": "R$ 75.000 (Clássico)",
+        "descricao": "A geração E28 refinou o design da E12 e foi a primeira a introduzir um motor a diesel na linha Série 5, além de ser a base para o lendário primeiro M5.",
+        "linkOficial": "#",
+        "cilindrada": "2.7L 6-cilindros",
+        "torque": "24.5 kgfm",
+        "aceleracao": "9.4s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E34)",
+        "pontoChave": "Geração que deu origem ao primeiro M5, criando o segmento de 'super sedãs'.",
+        "perfilUso": [
+          "Clássico",
+          "Anos 80",
+          "Design",
+          "Origem do M5"
+        ],
+        "cores": [
+          {
+            "nome": "Arctic Blue",
+            "nome_pt": "Azul Ártico",
+            "hex": "#C6E6E6"
+          },
+          {
+            "nome": "Burgundy Red",
+            "nome_pt": "Vermelho Borgonha",
+            "hex": "#800020"
+          },
+          {
+            "nome": "Graphite Metallic",
+            "nome_pt": "Grafite Metálico",
+            "hex": "#383428"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E12 (1972-1981)",
+        "ano": "1978",
+        "potencia": "122 cv",
+        "categoria": "Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E12%20(1972-1981)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E12%20(1972-1981)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%205%20Series,E12%20(1972-1981)"
+        ],
+        "preco": "R$ 95.000 (Clássico de Coleção)",
+        "descricao": "A primeira geração que inaugurou a nomenclatura 'Série 5'. Desenhada por Paul Bracq, estabeleceu o DNA de sedã esportivo de luxo da BMW.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros",
+        "torque": "16.3 kgfm",
+        "aceleracao": "12.9s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração E28)",
+        "pontoChave": "A origem da linhagem Série 5, estabelecendo o padrão para sedãs esportivos de luxo.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Histórico",
+          "Origem",
+          "Design",
+          "Anos 70"
+        ],
+        "cores": [
+          {
+            "nome": "Sahara Beige",
+            "nome_pt": "Bege Sahara",
+            "hex": "#F4A460"
+          },
+          {
+            "nome": "Turkis Metallic",
+            "nome_pt": "Turquesa Metálico",
+            "hex": "#40E0D0"
+          },
+          {
+            "nome": "Garnet Red Metallic",
+            "nome_pt": "Vermelho Granada Metálico",
+            "hex": "#733635"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW iX3",
+    "versoes": [
+      {
+        "geracao": "Neue Klasse (2025-Atual)",
+        "ano": "2026",
+        "potencia": "350 cv (Estimado)",
+        "categoria": "Elétrico / SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX3,Neue%20Klasse%20(2025-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX3,Neue%20Klasse%20(2025-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX3,Neue%20Klasse%20(2025-Atual)"
+        ],
+        "preco": "R$ 550.000 (Estimado)",
+        "descricao": "A segunda geração marca o início da nova era 'Neue Klasse' da BMW, utilizando uma plataforma totalmente nova e dedicada a veículos elétricos para maior autonomia e tecnologias avançadas.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "45.0 kgfm (Estimado)",
+        "aceleracao": "6.0s (Estimado)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Inaugura a plataforma 'Neue Klasse', dedicada a elétricos, com arquitetura de 800V para carregamento ultrarrápido.",
+        "perfilUso": [
+          "Elétrico",
+          "Futuro",
+          "Tecnologia de Ponta",
+          "Sustentabilidade",
+          "Design Minimalista",
+          "Eficiência"
+        ],
+        "cores": [
+          {
+            "nome": "Mineral White",
+            "nome_pt": "Branco Mineral",
+            "hex": "#F0EAD6"
+          },
+          {
+            "nome": "Carbon Black",
+            "nome_pt": "Preto Carbono",
+            "hex": "#141414"
+          },
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "G08 (2020-2025)",
+        "ano": "2024",
+        "potencia": "286 cv",
+        "categoria": "Elétrico / SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX3,G08%20(2020-2025)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX3,G08%20(2020-2025)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX3,G08%20(2020-2025)"
+        ],
+        "preco": "R$ 500.950",
+        "descricao": "A primeira geração do iX3, baseada na plataforma CLAR do X3 a combustão. Foi a primeira adaptação totalmente elétrica de um SUV principal da BMW, focando em eficiência e luxo.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "40.8 kgfm",
+        "aceleracao": "6.8s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração Neue Klasse)",
+        "pontoChave": "Baseado na plataforma CLAR, foi a primeira adaptação totalmente elétrica de um SUV principal da BMW.",
+        "perfilUso": [
+          "Elétrico",
+          "Urbano",
+          "Eficiência",
+          "Luxo",
+          "Família"
+        ],
+        "cores": [
+          {
+            "nome": "Piemont Red",
+            "nome_pt": "Vermelho Piemont",
+            "hex": "#9E1B32"
+          },
+          {
+            "nome": "Sophisto Grey",
+            "nome_pt": "Cinza Sophisto",
+            "hex": "#3A3B3C"
+          },
+          {
+            "nome": "Cashmere Silver",
+            "nome_pt": "Prata Cashmere",
+            "hex": "#C3BBA6"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Europa",
+          "Ásia",
+          "Brasil"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M3",
+    "versoes": [
+      {
+        "geracao": "G80 (2021-Atual)",
+        "ano": "2026",
+        "potencia": "473 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M3,G80%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M3,G80%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M3,G80%20(2021-Atual)"
+        ],
+        "preco": "R$ 799.950",
+        "descricao": "A versão purista do ícone. O BMW M3 com câmbio manual de 6 marchas e tração traseira oferece a conexão mais pura e visceral entre homem e máquina, para quem busca a essência do prazer de dirigir.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "56.1 kgfm",
+        "aceleracao": "4.2s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "A única versão da geração G80 disponível com câmbio manual, um item raro e desejado por entusiastas.",
+        "perfilUso": [
+          "Purista",
+          "Prazer ao Dirigir",
+          "Entusiasta",
+          "Câmbio Manual",
+          "Performance"
+        ],
+        "cores": [
+          {
+            "nome": "Sao Paulo Yellow",
+            "hex": "#DDE221"
+          },
+          {
+            "nome": "Isle of Man Green",
+            "nome_pt": "Verde Isle of Man",
+            "hex": "#2A5541"
+          },
+          {
+            "nome": "Portimao Blue",
+            "nome_pt": "Azul Portimão",
+            "hex": "#003366"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M3 Competition",
+    "versoes": [
+      {
+        "geracao": "G80 LCI (2024-Atual)",
+        "ano": "2026",
+        "potencia": "523 cv",
+        "categoria": "Sedã / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M3%20Competition,G80%20LCI%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M3%20Competition,G80%20LCI%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M3%20Competition,G80%20LCI%20(2024-Atual)"
+        ],
+        "preco": "R$ 849.950",
+        "descricao": "A versão Competition com o facelift (LCI) da geração G80. Com mais potência na versão xDrive, tração integral inteligente e câmbio automático de 8 marchas, é a arma definitiva para performance máxima em qualquer condição.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "66.3 kgfm",
+        "aceleracao": "3.9s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "A tração M xDrive permite alternar entre 4WD, 4WD Sport e 2WD (tração traseira pura), oferecendo o melhor de todos os mundos.",
+        "perfilUso": [
+          "Performance Extrema",
+          "Pista",
+          "Adrenalina",
+          "Tecnologia",
+          "Uso Diário",
+          "Família Esportiva"
+        ],
+        "cores": [
+          {
+            "nome": "Sao Paulo Yellow",
+            "hex": "#DDE221"
+          },
+          {
+            "nome": "Isle of Man Green",
+            "nome_pt": "Verde Isle of Man",
+            "hex": "#2A5541"
+          },
+          {
+            "nome": "Portimao Blue",
+            "nome_pt": "Azul Portimão",
+            "hex": "#003366"
+          },
+          {
+            "nome": "Toronto Red",
+            "nome_pt": "Vermelho Toronto",
+            "hex": "#C02C2A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X2",
+    "versoes": [
+      {
+        "geracao": "U10 (2023-Atual)",
+        "ano": "2024",
+        "potencia": "312 cv (M35i)",
+        "categoria": "SUV / Coupé",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X2,U10%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X2,U10%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X2,U10%20(2023-Atual)"
+        ],
+        "preco": "R$ 450.000 (Estimado)",
+        "descricao": "A segunda geração do X2 adota um design de SUV Coupé mais pronunciado, com uma traseira inclinada e um visual mais agressivo. Também introduz a versão totalmente elétrica iX2.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "40.8 kgfm",
+        "aceleracao": "5.4s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Transformação para um design de SUV Coupé e introdução da variante 100% elétrica iX2.",
+        "perfilUso": [
+          "Design",
+          "Jovem",
+          "Urbano",
+          "Estilo",
+          "Tecnologia",
+          "Performance"
+        ],
+        "cores": [
+          {
+            "nome": "Frozen Portimao Blue",
+            "nome_pt": "Azul Portimão Fosco",
+            "hex": "#3A5F8A"
+          },
+          {
+            "nome": "Fire Red",
+            "nome_pt": "Vermelho Fire",
+            "hex": "#B22222"
+          },
+          {
+            "nome": "Skyscraper Grey",
+            "nome_pt": "Cinza Skyscraper",
+            "hex": "#5A626C"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F39 (2018-2023)",
+        "ano": "2020",
+        "potencia": "302 cv (M35i)",
+        "categoria": "SUV / Crossover",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X2,F39%20(2018-2023)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X2,F39%20(2018-2023)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X2,F39%20(2018-2023)"
+        ],
+        "preco": "R$ 280.000 (Usado)",
+        "descricao": "A primeira geração do X2, um crossover compacto com um design arrojado e esportivo, focado em um público mais jovem. Conhecido pelo emblema da BMW no pilar C, uma homenagem aos coupés clássicos.",
+        "linkOficial": "#",
+        "cilindrada": "2.0L 4-cilindros Turbo",
+        "torque": "45.9 kgfm",
+        "aceleracao": "4.9s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração U10)",
+        "pontoChave": "Design único de crossover e o detalhe do logotipo no pilar C, remetendo a modelos clássicos como o 2000 CS.",
+        "perfilUso": [
+          "Design Diferenciado",
+          "Jovem",
+          "Urbano",
+          "Performance",
+          "Estilo"
+        ],
+        "cores": [
+          {
+            "nome": "Galvanic Gold",
+            "nome_pt": "Dourado Galvânico",
+            "hex": "#DAA520"
+          },
+          {
+            "nome": "Misano Blue",
+            "nome_pt": "Azul Misano",
+            "hex": "#0066CC"
+          },
+          {
+            "nome": "Sunset Orange",
+            "nome_pt": "Laranja Sunset",
+            "hex": "#E56717"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X4",
+    "versoes": [
+      {
+        "geracao": "G02 (2018-Atual)",
+        "ano": "2024",
+        "potencia": "382 cv (M40i)",
+        "categoria": "SUV / Coupé",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4,G02%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4,G02%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4,G02%20(2018-Atual)"
+        ],
+        "preco": "R$ 620.000",
+        "descricao": "A segunda geração do X4, com um design mais atlético e tecnologia atualizada, incluindo o BMW Live Cockpit Professional. Continua a ser a alternativa coupé ao X3.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Turbo",
+        "torque": "51 kgfm",
+        "aceleracao": "4.5s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Design traseiro refinado com lanternas mais finas e horizontais, e interior tecnologicamente avançado.",
+        "perfilUso": [
+          "Design",
+          "Performance",
+          "Estilo",
+          "Luxo",
+          "Tecnologia"
+        ],
+        "cores": [
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          },
+          {
+            "nome": "Sophisto Grey",
+            "nome_pt": "Cinza Sophisto",
+            "hex": "#3A3B3C"
+          },
+          {
+            "nome": "Sunstone Metallic",
+            "nome_pt": "Dourado Sunstone Metálico",
+            "hex": "#C8AD7F"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "F26 (2014-2018)",
+        "ano": "2016",
+        "potencia": "306 cv (35i)",
+        "categoria": "SUV / Coupé",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4,F26%20(2014-2018)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4,F26%20(2014-2018)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4,F26%20(2014-2018)"
+        ],
+        "preco": "R$ 250.000 (Usado)",
+        "descricao": "A primeira geração do X4, que estabeleceu o conceito de um 'Sports Activity Coupé' de tamanho médio, baseado no X3, mas com um teto inclinado e um apelo mais esportivo.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Turbo",
+        "torque": "40.8 kgfm",
+        "aceleracao": "5.5s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração G02)",
+        "pontoChave": "Criou o nicho de SUV Coupé de médio porte para a BMW, seguindo o sucesso do X6.",
+        "perfilUso": [
+          "Estilo",
+          "Design",
+          "Performance",
+          "Urbano"
+        ],
+        "cores": [
+          {
+            "nome": "Long Beach Blue",
+            "nome_pt": "Azul Long Beach",
+            "hex": "#007BA7"
+          },
+          {
+            "nome": "Melbourne Red",
+            "nome_pt": "Vermelho Melbourne",
+            "hex": "#A0202E"
+          },
+          {
+            "nome": "Glacier Silver",
+            "nome_pt": "Prata Glacier",
+            "hex": "#A7B0B8"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X6",
+    "versoes": [
+      {
+        "geracao": "G06 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "523 cv (M60i)",
+        "categoria": "SUV / Coupé",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6,G06%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6,G06%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6,G06%20(2019-Atual)"
+        ],
+        "preco": "R$ 1.175.000",
+        "descricao": "A terceira geração do X6, com um design ainda mais imponente e a controversa grade frontal iluminada 'Iconic Glow'. Oferece o máximo em luxo e performance no segmento.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "76.5 kgfm",
+        "aceleracao": "4.3s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introdução da grade iluminada 'Iconic Glow', um detalhe de design que se tornou uma assinatura.",
+        "perfilUso": [
+          "Status",
+          "Design Imponente",
+          "Luxo",
+          "Performance",
+          "Exclusividade"
+        ],
+        "cores": [
+          {
+            "nome": "Manhattan Green Metallic",
+            "nome_pt": "Verde Manhattan Metálico",
+            "hex": "#3B4D3D"
+          },
+          {
+            "nome": "Tanzanite Blue II",
+            "nome_pt": "Azul Tanzanita II",
+            "hex": "#1E3155"
+          },
+          {
+            "nome": "Ametrin Metallic",
+            "nome_pt": "Ametista Metálico",
+            "hex": "#9966CC"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E71 (2008-2014)",
+        "ano": "2010",
+        "potencia": "407 cv (50i)",
+        "categoria": "SUV / Coupé",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6,E71%20(2008-2014)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6,E71%20(2008-2014)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6,E71%20(2008-2014)"
+        ],
+        "preco": "R$ 150.000 (Usado)",
+        "descricao": "O pioneiro. A primeira geração do X6 chocou o mundo ao criar o segmento de 'Sports Activity Coupé' (SAC), combinando a posição de dirigir elevada de um SUV com o design de um coupé.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "61.2 kgfm",
+        "aceleracao": "5.4s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F16)",
+        "pontoChave": "O carro que inventou o segmento de SUV Coupé, um movimento de design ousado e controverso na época.",
+        "perfilUso": [
+          "Inovação",
+          "Design Polêmico",
+          "Status",
+          "Performance",
+          "Estilo"
+        ],
+        "cores": [
+          {
+            "nome": "Space Grey",
+            "nome_pt": "Cinza Space",
+            "hex": "#808285"
+          },
+          {
+            "nome": "Vermilion Red",
+            "nome_pt": "Vermelho Vermilion",
+            "hex": "#E34234"
+          },
+          {
+            "nome": "Deep Sea Blue",
+            "nome_pt": "Azul Deep Sea",
+            "hex": "#004B8D"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X7",
+    "versoes": [
+      {
+        "geracao": "G07 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "523 cv (M60i)",
+        "categoria": "SUV de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X7,G07%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X7,G07%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X7,G07%20(2019-Atual)"
+        ],
+        "preco": "R$ 1.155.000",
+        "descricao": "O maior e mais luxuoso SUV já produzido pela BMW. O X7 oferece três fileiras de assentos, um interior suntuoso e uma presença imponente, sendo o equivalente ao Série 7 no mundo dos SUVs.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "76.5 kgfm",
+        "aceleracao": "4.7s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "O primeiro SUV de 7 lugares da BMW, posicionado no topo da linha como o máximo em luxo e espaço.",
+        "perfilUso": [
+          "Família Grande",
+          "Luxo Extremo",
+          "Espaço",
+          "Viagem",
+          "Conforto",
+          "Status"
+        ],
+        "cores": [
+          {
+            "nome": "Arctic Grey Brilliant Effect",
+            "nome_pt": "Cinza Ártico Efeito Brilhante",
+            "hex": "#A2A2A1"
+          },
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          },
+          {
+            "nome": "Black Sapphire",
+            "nome_pt": "Preto Safira",
+            "hex": "#0F111A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW XM",
+    "versoes": [
+      {
+        "geracao": "G09 (2022-Atual)",
+        "ano": "2024",
+        "potencia": "748 cv (Label Red)",
+        "categoria": "SUV / Híbrido / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20XM,G09%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20XM,G09%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20XM,G09%20(2022-Atual)"
+        ],
+        "preco": "R$ 1.622.950",
+        "descricao": "O primeiro modelo exclusivo da divisão M desde o icônico M1. O XM é um SUV híbrido plug-in de altíssima performance, com um design extravagante e o interior mais luxuoso já feito para um modelo M.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo + Elétrico",
+        "torque": "102 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "O primeiro modelo M dedicado desde o M1 dos anos 70 e o mais potente BMW de produção em série já feito.",
+        "perfilUso": [
+          "Exclusividade",
+          "Performance Extrema",
+          "Design Extravagante",
+          "Híbrido",
+          "Luxo",
+          "Status"
+        ],
+        "cores": [
+          {
+            "nome": "Dravit Grey",
+            "nome_pt": "Cinza Dravit",
+            "hex": "#4B4D46"
+          },
+          {
+            "nome": "Marina Bay Blue",
+            "nome_pt": "Azul Marina Bay",
+            "hex": "#00537E"
+          },
+          {
+            "nome": "Toronto Red",
+            "nome_pt": "Vermelho Toronto",
+            "hex": "#C02C2A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M8 Competition Gran Coupé",
+    "versoes": [
+      {
+        "geracao": "F93 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "617 cv",
+        "categoria": "Coupé de 4 portas / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M8%20Competition%20Gran%20Coupé,F93%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M8%20Competition%20Gran%20Coupé,F93%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M8%20Competition%20Gran%20Coupé,F93%20(2019-Atual)"
+        ],
+        "preco": "R$ 1.257.950",
+        "descricao": "O auge da performance e luxo da BMW M. Combina o design de um Gran Coupé com a performance de um supercarro, utilizando o mesmo V8 biturbo do M5.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "76.5 kgfm",
+        "aceleracao": "3.2s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "O modelo M mais luxuoso e potente da linha regular, oferecendo performance de supercarro com conforto de primeira classe.",
+        "perfilUso": [
+          "Supercarro de 4 portas",
+          "Luxo Extremo",
+          "Performance",
+          "Exclusividade",
+          "Status"
+        ],
+        "cores": [
+          {
+            "nome": "Brands Hatch Grey",
+            "nome_pt": "Cinza Brands Hatch",
+            "hex": "#63666A"
+          },
+          {
+            "nome": "Aventurine Red",
+            "nome_pt": "Vermelho Aventurine",
+            "hex": "#753B3B"
+          },
+          {
+            "nome": "Alvite Grey",
+            "nome_pt": "Cinza Alvite",
+            "hex": "#A9A9A9"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X3 M Competition",
+    "versoes": [
+      {
+        "geracao": "F97 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "503 cv",
+        "categoria": "SUV / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3%20M%20Competition,F97%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3%20M%20Competition,F97%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X3%20M%20Competition,F97%20(2019-Atual)"
+        ],
+        "preco": "R$ 764.950",
+        "descricao": "A primeira vez que o X3 recebeu um tratamento M completo. Equipado com o motor S58, o mesmo do M3/M4, este SUV oferece a performance de um carro esportivo com a praticidade do dia a dia.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "66.3 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Primeira geração do X3 a receber uma versão M completa, utilizando o aclamado motor S58.",
+        "perfilUso": [
+          "SUV Esportivo",
+          "Performance",
+          "Uso Diário",
+          "Família Esportiva",
+          "Pista"
+        ],
+        "cores": [
+          {
+            "nome": "Donington Grey",
+            "nome_pt": "Cinza Donington",
+            "hex": "#A1A1A1"
+          },
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          },
+          {
+            "nome": "Toronto Red",
+            "nome_pt": "Vermelho Toronto",
+            "hex": "#C02C2A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X4 M Competition",
+    "versoes": [
+      {
+        "geracao": "F98 (2019-Atual)",
+        "ano": "2024",
+        "potencia": "503 cv",
+        "categoria": "SUV / Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4%20M%20Competition,F98%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4%20M%20Competition,F98%20(2019-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X4%20M%20Competition,F98%20(2019-Atual)"
+        ],
+        "preco": "R$ 774.950",
+        "descricao": "A versão coupé do X3 M. Combina a performance avassaladora do motor S58 com um design de SUV Coupé ainda mais agressivo e esportivo.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "66.3 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Combina a performance do X3 M com um design de carroceria mais esportivo e exclusivo.",
+        "perfilUso": [
+          "SUV Esportivo",
+          "Design",
+          "Performance",
+          "Estilo",
+          "Exclusividade"
+        ],
+        "cores": [
+          {
+            "nome": "Brooklyn Grey",
+            "nome_pt": "Cinza Brooklyn",
+            "hex": "#8C929A"
+          },
+          {
+            "nome": "Sao Paulo Yellow",
+            "hex": "#DDE221"
+          },
+          {
+            "nome": "Marina Bay Blue",
+            "nome_pt": "Azul Marina Bay",
+            "hex": "#00537E"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X5 M Competition",
+    "versoes": [
+      {
+        "geracao": "F95 (2020-Atual)",
+        "ano": "2024",
+        "potencia": "617 cv",
+        "categoria": "SUV / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5%20M%20Competition,F95%20(2020-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5%20M%20Competition,F95%20(2020-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5%20M%20Competition,F95%20(2020-Atual)"
+        ],
+        "preco": "R$ 1.185.950",
+        "descricao": "A geração atual do super SUV. O X5 M Competition combina luxo e espaço com a performance de um supercarro, graças ao seu potente motor V8 biturbo e tração M xDrive.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "76.5 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introduziu o sistema híbrido-leve de 48V para auxiliar o motor V8, melhorando a resposta em baixas rotações.",
+        "perfilUso": [
+          "Super SUV",
+          "Família",
+          "Performance Extrema",
+          "Luxo",
+          "Viagem"
+        ],
+        "cores": [
+          {
+            "nome": "Carbon Black",
+            "nome_pt": "Preto Carbono",
+            "hex": "#141414"
+          },
+          {
+            "nome": "Marina Bay Blue",
+            "nome_pt": "Azul Marina Bay",
+            "hex": "#00537E"
+          },
+          {
+            "nome": "Ametrin Metallic",
+            "nome_pt": "Ametista Metálico",
+            "hex": "#9966CC"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E70 (2009-2013)",
+        "ano": "2010",
+        "potencia": "547 cv",
+        "categoria": "SUV / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5%20M%20Competition,E70%20(2009-2013)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5%20M%20Competition,E70%20(2009-2013)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X5%20M%20Competition,E70%20(2009-2013)"
+        ],
+        "preco": "R$ 200.000 (Usado)",
+        "descricao": "A primeira geração do X5 M. Foi um marco ao provar que um SUV grande e pesado poderia ter a dinâmica de condução e a aceleração de um autêntico carro M.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "69.3 kgfm",
+        "aceleracao": "4.7s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F85)",
+        "pontoChave": "O primeiro SUV da história da BMW a receber o tratamento completo da divisão M.",
+        "perfilUso": [
+          "SUV Esportivo",
+          "Inovação",
+          "Performance",
+          "Família"
+        ],
+        "cores": [
+          {
+            "nome": "Monte Carlo Blue",
+            "nome_pt": "Azul Monte Carlo",
+            "hex": "#0066CC"
+          },
+          {
+            "nome": "Melbourne Red",
+            "nome_pt": "Vermelho Melbourne",
+            "hex": "#A0202E"
+          },
+          {
+            "nome": "Space Grey",
+            "nome_pt": "Cinza Space",
+            "hex": "#808285"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW X6 M Competition",
+    "versoes": [
+      {
+        "geracao": "F96 (2020-Atual)",
+        "ano": "2024",
+        "potencia": "617 cv",
+        "categoria": "SUV / Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6%20M%20Competition,F96%20(2020-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6%20M%20Competition,F96%20(2020-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6%20M%20Competition,F96%20(2020-Atual)"
+        ],
+        "preco": "R$ 1.225.950",
+        "descricao": "A versão mais extrema do SUV Coupé. O X6 M Competition combina um design imponente e agressivo com a performance de um supercarro, sendo um dos SUVs mais rápidos do mundo.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "76.5 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Design ainda mais agressivo e a mesma performance avassaladora do X5 M em um pacote de carroceria coupé.",
+        "perfilUso": [
+          "Super SUV",
+          "Design",
+          "Performance Extrema",
+          "Status",
+          "Exclusividade"
+        ],
+        "cores": [
+          {
+            "nome": "Tanzanite Blue II",
+            "nome_pt": "Azul Tanzanita II",
+            "hex": "#1E3155"
+          },
+          {
+            "nome": "Donington Grey",
+            "nome_pt": "Cinza Donington",
+            "hex": "#A1A1A1"
+          },
+          {
+            "nome": "Manhattan Green",
+            "nome_pt": "Verde Manhattan",
+            "hex": "#3B4D3D"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "E71 (2009-2014)",
+        "ano": "2010",
+        "potencia": "547 cv",
+        "categoria": "SUV / Coupé / M Series",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6%20M%20Competition,E71%20(2009-2014)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6%20M%20Competition,E71%20(2009-2014)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20X6%20M%20Competition,E71%20(2009-2014)"
+        ],
+        "preco": "R$ 210.000 (Usado)",
+        "descricao": "A primeira geração do X6 M, lançada junto com o X5 M. Chocou o mercado com sua combinação de tamanho, design de coupé e performance de carro esportivo.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "69.3 kgfm",
+        "aceleracao": "4.7s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pela geração F86)",
+        "pontoChave": "Junto com o X5 M E70, inaugurou a era dos SUVs de alta performance da divisão M.",
+        "perfilUso": [
+          "SUV Esportivo",
+          "Design",
+          "Performance",
+          "Status"
+        ],
+        "cores": [
+          {
+            "nome": "Long Beach Blue",
+            "nome_pt": "Azul Long Beach",
+            "hex": "#007BA7"
+          },
+          {
+            "nome": "Silverstone Metallic",
+            "nome_pt": "Prata Silverstone Metálico",
+            "hex": "#C0C0C0"
+          },
+          {
+            "nome": "Black Sapphire",
+            "nome_pt": "Preto Safira",
+            "hex": "#0F111A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW iX1",
+    "versoes": [
+      {
+        "geracao": "U11 (2022-Atual)",
+        "ano": "2024",
+        "potencia": "313 cv",
+        "categoria": "Elétrico / SUV",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX1,U11%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX1,U11%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20iX1,U11%20(2022-Atual)"
+        ],
+        "preco": "R$ 434.950",
+        "descricao": "A versão totalmente elétrica do popular X1. O iX1 combina a versatilidade de um SUV compacto com a resposta instantânea e a eficiência da propulsão elétrica, ideal para a cidade e viagens.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "50.4 kgfm",
+        "aceleracao": "5.6s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Democratizou a tração integral elétrica (xDrive) no segmento de SUVs compactos da BMW.",
+        "perfilUso": [
+          "Elétrico",
+          "Urbano",
+          "Família",
+          "Tecnologia",
+          "Sustentabilidade",
+          "Eficiência"
+        ],
+        "cores": [
+          {
+            "nome": "Space Silver",
+            "nome_pt": "Prata Space",
+            "hex": "#A1A1A1"
+          },
+          {
+            "nome": "Cape York Green",
+            "nome_pt": "Verde Cape York",
+            "hex": "#6C7D52"
+          },
+          {
+            "nome": "Utah Orange",
+            "nome_pt": "Laranja Utah",
+            "hex": "#FF7F50"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW i5",
+    "versoes": [
+      {
+        "geracao": "G60 (2023-Atual)",
+        "ano": "2024",
+        "potencia": "601 cv",
+        "categoria": "Elétrico / Sedã de Luxo / M Performance",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i5,G60%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i5,G60%20(2023-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i5,G60%20(2023-Atual)"
+        ],
+        "preco": "R$ 759.950",
+        "descricao": "A versão elétrica do lendário Série 5. O i5 M60 xDrive combina o luxo e a tecnologia do novo Série 5 com a performance avassaladora da divisão M, tudo com zero emissões.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "83.6 kgfm",
+        "aceleracao": "3.8s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "O primeiro Série 5 totalmente elétrico a receber o tratamento M Performance, com performance de M5 em um pacote elétrico.",
+        "perfilUso": [
+          "Elétrico",
+          "Performance Extrema",
+          "Executivo",
+          "Tecnologia de Ponta",
+          "Luxo",
+          "Sustentabilidade"
+        ],
+        "cores": [
+          {
+            "nome": "Carbon Black",
+            "nome_pt": "Preto Carbono",
+            "hex": "#141414"
+          },
+          {
+            "nome": "Phytonic Blue",
+            "nome_pt": "Azul Phytonic",
+            "hex": "#004E98"
+          },
+          {
+            "nome": "Brooklyn Grey",
+            "nome_pt": "Cinza Brooklyn",
+            "hex": "#8C929A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW i7",
+    "versoes": [
+      {
+        "geracao": "G70 (2022-Atual)",
+        "ano": "2024",
+        "potencia": "544 cv",
+        "categoria": "Elétrico / Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i7,G70%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i7,G70%20(2022-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20i7,G70%20(2022-Atual)"
+        ],
+        "preco": "R$ 1.282.950",
+        "descricao": "O ápice do luxo elétrico. O i7 é a versão 100% elétrica do Série 7, oferecendo uma experiência de viagem em primeira classe com silêncio absoluto, tecnologia de ponta e performance sem esforço.",
+        "linkOficial": "#",
+        "cilindrada": "N/A (Elétrico)",
+        "torque": "75.9 kgfm",
+        "aceleracao": "4.7s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introduziu a 'Theatre Screen' de 31 polegadas para os passageiros, redefinindo o entretenimento a bordo em um carro de luxo.",
+        "perfilUso": [
+          "Elétrico",
+          "Luxo Extremo",
+          "Tecnologia de Ponta",
+          "Conforto Absoluto",
+          "Status",
+          "Sustentabilidade"
+        ],
+        "cores": [
+          {
+            "nome": "Oxide Grey",
+            "nome_pt": "Cinza Oxide",
+            "hex": "#7C7C75"
+          },
+          {
+            "nome": "Tanzanite Blue II",
+            "nome_pt": "Azul Tanzanita II",
+            "hex": "#1E3155"
+          },
+          {
+            "nome": "Dravit Grey",
+            "nome_pt": "Cinza Dravit",
+            "hex": "#4B4D46"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW Z1",
+    "versoes": [
+      {
+        "geracao": "E30 Z1 (1989-1991)",
+        "ano": "1990",
+        "potencia": "168 cv",
+        "categoria": "Roadster / Clássico",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z1,E30%20Z1%20(1989-1991)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z1,E30%20Z1%20(1989-1991)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z1,E30%20Z1%20(1989-1991)"
+        ],
+        "preco": "R$ 400.000 (Clássico de Coleção)",
+        "descricao": "Um projeto futurista que se tornou realidade. O Z1 é um dos roadsters mais únicos já feitos, famoso por sua carroceria de plástico e, principalmente, por suas portas que deslizam verticalmente para dentro da carroceria.",
+        "linkOficial": "#",
+        "cilindrada": "2.5L 6-cilindros",
+        "torque": "22.6 kgfm",
+        "aceleracao": "7.9s (0-100 km/h)",
+        "statusProducao": "Descontinuado",
+        "pontoChave": "Famoso por suas portas únicas que se retraem verticalmente para dentro das soleiras do carro.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Design Futurista",
+          "Exclusividade",
+          "Inovação",
+          "Raro",
+          "Porta Vertical"
+        ],
+        "cores": [
+          {
+            "nome": "Top Red",
+            "nome_pt": "Vermelho Top",
+            "hex": "#D21F3C"
+          },
+          {
+            "nome": "Fun Yellow",
+            "nome_pt": "Amarelo Fun",
+            "hex": "#F7E81B"
+          },
+          {
+            "nome": "Dream Black",
+            "nome_pt": "Preto Dream",
+            "hex": "#101010"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Europa"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW Z3",
+    "versoes": [
+      {
+        "geracao": "M Coupé (1998-2002)",
+        "ano": "2000",
+        "potencia": "315 cv",
+        "categoria": "Coupé / M Series / Clássico",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z3,M%20Coupé%20(1998-2002)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z3,M%20Coupé%20(1998-2002)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z3,M%20Coupé%20(1998-2002)"
+        ],
+        "preco": "R$ 350.000 (Clássico Cult)",
+        "descricao": "Apelidado de 'clown shoe' (sapato de palhaço) por seu design único de shooting-brake, o Z3 M Coupé é um cult classic reverenciado por sua performance crua, dirigibilidade afiada e design controverso.",
+        "linkOficial": "#",
+        "cilindrada": "3.2L 6-cilindros",
+        "torque": "35.7 kgfm",
+        "aceleracao": "5.1s (0-100 km/h)",
+        "statusProducao": "Descontinuado",
+        "pontoChave": "Design 'shooting-brake' único e performance M pura, que o tornaram um dos carros mais cultuados por entusiastas.",
+        "perfilUso": [
+          "Clássico Cult",
+          "Entusiasta",
+          "Pista",
+          "Design Único",
+          "Raro",
+          "Sapato de Palhaço"
+        ],
+        "cores": [
+          {
+            "nome": "Estoril Blue",
+            "nome_pt": "Azul Estoril",
+            "hex": "#00539C"
+          },
+          {
+            "nome": "Imola Red",
+            "nome_pt": "Vermelho Imola",
+            "hex": "#E60026"
+          },
+          {
+            "nome": "Phoenix Yellow",
+            "nome_pt": "Amarelo Phoenix",
+            "hex": "#E49B0F"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      },
+      {
+        "geracao": "Roadster (1995-2002)",
+        "ano": "1998",
+        "potencia": "190 cv",
+        "categoria": "Roadster / Clássico",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z3,Roadster%20(1995-2002)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z3,Roadster%20(1995-2002)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z3,Roadster%20(1995-2002)"
+        ],
+        "preco": "R$ 120.000 (Usado)",
+        "descricao": "O roadster que colocou a BMW de volta no mapa dos conversíveis de dois lugares. O Z3 ganhou fama mundial após sua aparição no filme 'GoldenEye' de James Bond, tornando-se um ícone pop dos anos 90.",
+        "linkOficial": "#",
+        "cilindrada": "2.8L 6-cilindros",
+        "torque": "28.1 kgfm",
+        "aceleracao": "6.9s (0-100 km/h)",
+        "statusProducao": "Descontinuado (substituído pelo Z4)",
+        "pontoChave": "Tornou-se um ícone da cultura pop ao ser o carro de James Bond no filme 'GoldenEye' (1995).",
+        "perfilUso": [
+          "Clássico",
+          "Conversível",
+          "Anos 90",
+          "Cultura Pop",
+          "Fim de Semana",
+          "James Bond"
+        ],
+        "cores": [
+          {
+            "nome": "Atlanta Blue",
+            "nome_pt": "Azul Atlanta",
+            "hex": "#0067A5"
+          },
+          {
+            "nome": "Boston Green",
+            "nome_pt": "Verde Boston",
+            "hex": "#2E4D4C"
+          },
+          {
+            "nome": "Bright Red",
+            "nome_pt": "Vermelho Brilhante",
+            "hex": "#FF0000"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW Z8",
+    "versoes": [
+      {
+        "geracao": "E52 (2000-2003)",
+        "ano": "2001",
+        "potencia": "395 cv",
+        "categoria": "Roadster / Clássico",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z8,E52%20(2000-2003)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z8,E52%20(2000-2003)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20Z8,E52%20(2000-2003)"
+        ],
+        "preco": "R$ 1.800.000 (Clássico de Coleção)",
+        "descricao": "Uma homenagem moderna ao lendário BMW 507 dos anos 50. O Z8 combinou um design retro-futurista deslumbrante com o potente motor V8 do M5 E39. Produzido em edição limitada, é um dos carros mais belos e cobiçados da história da BMW.",
+        "linkOficial": "#",
+        "cilindrada": "4.9L V8",
+        "torque": "51 kgfm",
+        "aceleracao": "4.7s (0-100 km/h)",
+        "statusProducao": "Descontinuado",
+        "pontoChave": "Design atemporal inspirado no clássico BMW 507 e equipado com o motor V8 do M5 E39.",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Design Atemporal",
+          "Exclusividade",
+          "V8 Aspirado",
+          "James Bond",
+          "Investimento"
+        ],
+        "cores": [
+          {
+            "nome": "Titanium Silver",
+            "nome_pt": "Prata Titanium",
+            "hex": "#A7A8A9"
+          },
+          {
+            "nome": "Stratus Grey",
+            "nome_pt": "Cinza Stratus",
+            "hex": "#808080"
+          },
+          {
+            "nome": "Topaz Blue",
+            "nome_pt": "Azul Topaz",
+            "hex": "#004B8D"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW E3 'New Six'",
+    "versoes": [
+      {
+        "geracao": "E3 (1968-1977)",
+        "ano": "1972",
+        "potencia": "170 cv",
+        "categoria": "Clássico / Sedã de Luxo",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20E3%20'New%20Six',E3%20(1968-1977)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20E3%20'New%20Six',E3%20(1968-1977)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20E3%20'New%20Six',E3%20(1968-1977)"
+        ],
+        "preco": "R$ 120.000 (Clássico)",
+        "descricao": "Conhecido como 'New Six', o BMW E3 foi o sedã de luxo que estabeleceu a reputação da marca no segmento premium e serviu como precursor direto do primeiro Série 7.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros",
+        "torque": "26.0 kgfm",
+        "aceleracao": "9.2s (0-100 km/h)",
+        "statusProducao": "Descontinuado",
+        "pontoChave": "O sedã que solidificou a BMW como uma fabricante de carros de luxo esportivos e antecessor do Série 7.",
+        "perfilUso": [
+          "Clássico",
+          "Histórico",
+          "Luxo",
+          "Anos 70",
+          "Conforto"
+        ],
+        "cores": [
+          {
+            "nome": "Chamonix White",
+            "nome_pt": "Branco Chamonix",
+            "hex": "#F5F5DC"
+          },
+          {
+            "nome": "Baikal Blue",
+            "nome_pt": "Azul Baikal",
+            "hex": "#003366"
+          },
+          {
+            "nome": "Verona Red",
+            "nome_pt": "Vermelho Verona",
+            "hex": "#9E2A2B"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Europa",
+          "América do Norte"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M2 Competition",
+    "versoes": [
+      {
+        "geracao": "G87 (2024-Atual)",
+        "ano": "2026",
+        "potencia": "473 cv",
+        "categoria": "Coupé / M Series / Competition",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2%20Competition,G87%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2%20Competition,G87%20(2024-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M2%20Competition,G87%20(2024-Atual)"
+        ],
+        "preco": "R$ 667.950",
+        "descricao": "A versão Competition da nova geração G87. Com mais potência extraída do motor S58 e um chassi ainda mais focado, ele eleva a experiência de 'mini-M4' a um novo patamar de performance.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "56.1 kgfm",
+        "aceleracao": "4.2s (0-100 km/h)",
+        "statusProducao": "Descontinuado",
+        "pontoChave": "Mais potência e um acerto de suspensão e direção ainda mais agressivo que o M2 G87 padrão, para máxima performance em pista.",
+        "perfilUso": [
+          "Pista",
+          "Entusiasta",
+          "Performance Extrema",
+          "Agilidade",
+          "Clássico Moderno"
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M4 Competition",
+    "versoes": [
+      {
+        "geracao": "G82 (2021-Atual)",
+        "ano": "2026",
+        "potencia": "503 cv",
+        "categoria": "Coupé / M Series / Competition",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Competition,G82%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Competition,G82%20(2021-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M4%20Competition,G82%20(2021-Atual)"
+        ],
+        "preco": "R$ 829.950",
+        "descricao": "A versão Competition da geração G82 do M4, com seu design arrojado e performance avassaladora. A expressão máxima da engenharia M em um coupé.",
+        "linkOficial": "#",
+        "cilindrada": "3.0L 6-cilindros Biturbo",
+        "torque": "66.3 kgfm",
+        "aceleracao": "3.9s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Introduziu a controversa grade vertical e, pela primeira vez, a opção de tração integral M xDrive para o M4.",
+        "perfilUso": [
+          "Performance",
+          "Pista",
+          "Prazer ao Dirigir",
+          "Turbo",
+          "Entusiasta",
+          "Torque"
+        ],
+        "cores": [
+          {
+            "nome": "Yas Marina Blue",
+            "nome_pt": "Azul Yas Marina",
+            "hex": "#3A8DCD"
+          },
+          {
+            "nome": "Austin Yellow",
+            "nome_pt": "Amarelo Austin",
+            "hex": "#E8B63A"
+          },
+          {
+            "nome": "Sakhir Orange",
+            "nome_pt": "Laranja Sakhir",
+            "hex": "#D94A2A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M5 Competition",
+    "versoes": [
+      {
+        "geracao": "F90 (2018-Atual)",
+        "ano": "2026",
+        "potencia": "617 cv",
+        "categoria": "Sedã / M Series / Competition",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5%20Competition,F90%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5%20Competition,F90%20(2018-Atual)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M5%20Competition,F90%20(2018-Atual)"
+        ],
+        "preco": "R$ 1.150.950",
+        "descricao": "A geração F90 na sua forma mais potente. Um sedã de negócios com o coração de um supercarro, com tração integral M xDrive para uma aceleração devastadora.",
+        "linkOficial": "#",
+        "cilindrada": "4.4L V8 Biturbo",
+        "torque": "76.5 kgfm",
+        "aceleracao": "3.3s (0-100 km/h)",
+        "statusProducao": "Em produção",
+        "pontoChave": "Primeiro M5 a oferecer tração integral (M xDrive), com um modo que permite desligá-la para se tornar 100% tração traseira.",
+        "perfilUso": [
+          "Super Sedã",
+          "Performance",
+          "Executivo",
+          "Pista",
+          "Tecnologia",
+          "Adrenalina"
+        ],
+        "cores": [
+          {
+            "nome": "Marina Bay Blue",
+            "nome_pt": "Azul Marina Bay",
+            "hex": "#00537E"
+          },
+          {
+            "nome": "Donington Grey",
+            "nome_pt": "Cinza Donington",
+            "hex": "#A1A1A1"
+          },
+          {
+            "nome": "Brands Hatch Grey",
+            "nome_pt": "Cinza Brands Hatch",
+            "hex": "#63666A"
+          }
+        ],
+        "vendidoBrasil": true,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "BMW M1",
+    "versoes": [
+      {
+        "geracao": "E26 (1978-1981)",
+        "ano": "1979",
+        "potencia": "273 cv",
+        "categoria": "Supercarro / M Series / Clássico",
+        "imagens": [
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M1,E26%20(1978-1981)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M1,E26%20(1978-1981)",
+          "https://source.unsplash.com/1200x800/?BMW,BMW%20M1,E26%20(1978-1981)"
+        ],
+        "preco": "R$ 3.500.000 (Clássico de Coleção)",
+        "descricao": "O único supercarro de motor central produzido em massa pela BMW. O M1 foi um projeto de homologação para corridas, desenhado por Giorgetto Giugiaro e desenvolvido pela Lamborghini. É o carro que deu origem à divisão M e uma lenda automotiva.",
+        "linkOficial": "#",
+        "cilindrada": "3.5L 6-cilindros",
+        "torque": "33.6 kgfm",
+        "aceleracao": "5.6s (0-100 km/h)",
+        "statusProducao": "Descontinuado",
+        "pontoChave": "O primeiro e único supercarro de motor central da BMW, cujo motor M88 equipou o primeiro M5 (E28).",
+        "perfilUso": [
+          "Clássico de Coleção",
+          "Histórico",
+          "Supercarro",
+          "Design Italiano",
+          "Raro",
+          "Investimento"
+        ],
+        "cores": [
+          {
+            "nome": "Inka Orange",
+            "nome_pt": "Laranja Inka",
+            "hex": "#F37736"
+          },
+          {
+            "nome": "Alpine White",
+            "nome_pt": "Branco Alpino",
+            "hex": "#F0F2F5"
+          },
+          {
+            "nome": "Brilliant Red",
+            "nome_pt": "Vermelho Brilhante",
+            "hex": "#FF0000"
+          }
+        ],
+        "vendidoBrasil": false,
+        "regioesVenda": [
+          "Global"
+        ]
+      }
+    ]
+  }
+]

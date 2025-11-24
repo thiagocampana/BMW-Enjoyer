@@ -1,0 +1,1008 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'); /* Importa a fonte Poppins do Google Fonts */
+
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+:root {
+    --primary-color: #007AFF; /* Cor primária (Azul M Performance) */
+    --secondary-color: #F5F5F5; /* Cor secundária (Branco suave para texto) */
+    --tertiary-color: #888; /* Cor terciária (cinza para placeholders) */
+    --bg-color: #0A0A0A; /* Cor de fundo (Preto) */
+    --card-bg-color: #1A1A1A; /* Cor de fundo dos cards (Cinza) */
+}
+
+/* Cores para o Tema Claro */
+body.light-theme {
+    --primary-color: #0066CC; /* Azul um pouco mais escuro para contraste */
+    --secondary-color: #1A1A1A; /* Texto principal escuro */
+    --tertiary-color: #6C757D; /* Cinza mais suave e moderno para textos de apoio */
+    --bg-color: #F0F2F5;       /* Fundo em cinza muito suave */
+    --card-bg-color: #FFFFFF; /* Cards brancos */
+    --button-bg-color: #F0F2F5; /* Cor de fundo para botões inativos no tema claro */
+}
+
+/* Animação da linha de preloader */
+#preloader-line {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+    box-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color);
+    z-index: 9999;
+    transform: translateX(-100%);
+    animation: run-across 1.2s 0.2s ease-in-out forwards;
+}
+
+body.loaded #preloader-line {
+    display: none;
+}
+
+@keyframes run-across {
+    100% { transform: translateX(100%); }
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    background: var(--bg-color); /* Define a cor de fundo usando uma variável */
+    color: var(--secondary-color); /* Define a cor do texto padrão usando uma variável */
+    font-family: "Poppins", sans-serif; /* Define a família da fonte */
+}
+
+header {
+    padding: 1.5rem 2rem; /* Espaçamento interno aumentado para mais presença */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-between; /* Distribui os itens com espaço entre eles */
+    position: fixed; /* Mantém o cabeçalho fixo no topo da página */
+    top: 0; /* Posição do topo quando sticky */
+    left: 0; /* Garante que comece na borda esquerda */
+    right: 0; /* Garante que vá até a borda direita */
+    background: rgba(10, 10, 10, 0.75); /* Fundo semitransparente para o efeito de vidro */
+    backdrop-filter: blur(10px); /* O efeito de blur que desfoca o conteúdo atrás */
+    -webkit-backdrop-filter: blur(10px); /* Suporte para navegadores mais antigos (Safari) */
+    z-index: 1000; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    border-bottom: 1px solid rgba(0, 122, 255, 0.2); /* Borda azul sutil */
+    transition: all 0.3s ease-in-out; /* Adiciona transição suave para todas as propriedades */
+    width: 100%;
+}
+/* Ajuste para o tema claro */
+body.light-theme header {
+    background: rgba(255, 255, 255, 0.75);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('https://images.unsplash.com/photo-1617531322474-33a3363cf4de?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'); /* Imagem de fundo */
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1; /* Deixa a imagem ultra discreta */
+    filter: blur(3px) grayscale(50%); /* Desfoque e leve perda de cor */
+    z-index: -1; /* Coloca a imagem atrás do conteúdo */
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem; /* Espaçamento entre os elementos flex */
+    max-width: 1360px; /* Aumenta a largura máxima para melhor adaptação em telas largas */
+    margin: 0 auto;
+    width: 100%;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+}
+
+.header-left, .header-right {
+    flex: 1; /* Garante que os lados ocupem espaço igual, empurrando a navegação para o centro */
+}
+
+.header-right {
+    justify-content: flex-end; /* Alinha o conteúdo (se houver) à direita */
+}
+
+header.scrolled {
+    padding: 1rem 2rem; /* Padding ajustado para o novo tamanho */
+}
+
+.logo {
+    font-size: 1.75rem; /* Tamanho da fonte do logo aumentado */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 500; /* Peso da fonte (médio) */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: font-size 0.3s ease-in-out; /* Adiciona transição suave para o tamanho da fonte */
+}
+
+header.scrolled .logo {
+    font-size: 1.5rem; /* Tamanho ajustado para o estado de rolagem */
+}
+
+.main-nav {
+    display: flex;
+    gap: 2rem; /* Aumenta o espaçamento entre os links */
+}
+
+.main-nav a {
+    color: var(--tertiary-color);
+    text-decoration: none;
+    font-weight: 400; /* Deixa a fonte um pouco mais leve para um visual mais clean */
+    font-size: 1.1rem; /* Aumenta o tamanho da fonte dos links */
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 7rem 1rem 2rem; /* Aumenta o padding-top para compensar o header fixo e diminui o inferior */
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-color);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--tertiary-color);
+    margin-bottom: 2rem;
+}
+
+.search-container {    
+    justify-content: center;
+    display: flex;
+    flex-direction: column; /* Coloca os itens em coluna */
+    align-items: center; /* Centraliza os itens na coluna */
+    gap: 1rem; /* Aumenta o espaço entre o input e o botão */
+    margin-top: 2rem; /* Adiciona espaço acima da busca */
+}
+
+ .input-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+}
+
+ #search-input {
+    padding: 0.75rem 1.5rem; /* Espaçamento interno maior */
+    padding-right: 3.5rem; /* Espaço extra à direita para o ícone */
+    border-radius: 8px; /* Arredonda as bordas */
+    border: 1px solid var(--card-bg-color); /* Define a borda */
+    background: var(--bg-color); /* Cor de fundo */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1rem; /* Tamanho da fonte */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 100%; /* Largura do input */
+    max-width: 500px;
+    color: var(--secondary-color); /* Cor do texto digitado */    
+}
+
+ #search-input::placeholder {
+    font-size: 0.9rem; /* Tamanho da fonte do placeholder */
+    font-weight: 300; /* Peso da fonte do placeholder */
+    color: var(--tertiary-color); /* Cor do texto do placeholder */
+}
+
+ #search-input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--primary-color); /* Muda a cor da borda ao focar */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra de caixa para indicar foco */
+}
+
+/* --- Estilos do Menu de Sugestões Customizado --- */
+.suggestions-container {
+    display: none; /* Começa escondido */
+    position: absolute;
+    top: calc(100% + 5px); /* Posiciona abaixo do input com um pequeno espaço */
+    left: 0;
+    right: 0;
+    background-color: var(--card-bg-color);
+    border: 1px solid rgba(0, 122, 255, 0.2);
+    border-radius: 8px;
+    z-index: 1001;
+    max-height: 300px;
+    overflow-y: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.suggestion-item {
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    color: var(--tertiary-color);
+    transition: all 0.2s ease;
+    font-size: 0.9rem;
+}
+
+.suggestion-item.recent {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 500;
+}
+
+.suggestion-item.recent svg {
+    flex-shrink: 0; /* Impede que o ícone seja espremido */
+    color: var(--primary-color);
+}
+
+.suggestion-item:hover {
+    background-color: rgba(0, 122, 255, 0.1);
+    color: var(--secondary-color);
+}
+
+.suggestion-item.active {
+    background-color: var(--primary-color);
+    color: #fff;
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.icon-btn {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    color: var(--tertiary-color);
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+    color: var(--primary-color);
+}
+
+.icon-btn.is-listening {
+    color: #ff4d4d; /* Cor vermelha para indicar que está ouvindo */
+    animation: pulse-light 1.5s infinite;
+}
+
+#botao-ia {
+    padding: 0.75rem 1.5rem; /* Espaçamento interno maior */
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    margin-top: 0; /* Remove a margem que não é mais necessária no cabeçalho */
+}
+
+#botao-ia:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    box-shadow: 0 0 15px var(--primary-color), 0 0 25px var(--primary-color); /* Efeito de brilho azul */
+    animation: pulse-light 1.5s infinite; /* Animação de pulso contínua no hover */
+}
+
+main {
+    max-width: 1200px; /* Largura máxima do conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    padding: 0 1rem;
+}
+
+#results {
+    padding: 6rem 0 2rem; /* Padding-top aumentado para maior respiro visual */
+    position: relative; /* Para a linha horizontal */
+}
+
+#results h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--secondary-color);
+}
+
+/* Linha horizontal suave */
+#results::before {
+    content: '';
+    position: absolute;
+    top: 2rem; /* Posição da linha */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0, 122, 255, 0.15), transparent);
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--tertiary-color);
+    margin-top: -1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 1rem;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    background-color: var(--button-bg-color, transparent); /* Usa a variável ou fallback para transparente */
+    color: var(--tertiary-color);
+    border: 1px solid var(--card-bg-color);
+}
+
+.filter-btn:hover {
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.no-results {
+    text-align: center;
+    color: var(--tertiary-color);
+    font-size: 1.2rem;
+    padding: 4rem 1rem;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+article.card {
+    position: relative; /* Necessário para o efeito de loading */
+    background: var(--card-bg-color); /* Fundo cinza para o card */
+    border-radius: 12px; /* Bordas arredondadas */
+    margin-bottom: 0; /* Removido pois o grid tem gap */
+    box-shadow: none;
+    transition: transform 0.6s ease-out, box-shadow 0.3s ease, opacity 0.6s ease-out, filter 0.6s ease-out; /* Transição suave com blur */
+    border: 1px solid transparent;
+    overflow: hidden; /* Garante que a imagem não ultrapasse as bordas arredondadas */
+    opacity: 0; /* Estado inicial: invisível */
+    transform: translateY(20px); /* Estado inicial: ligeiramente para baixo */
+    filter: blur(4px); /* Estado inicial: desfocado */
+}
+
+article.card.visible {
+    opacity: 1; /* Estado final: visível */
+    transform: translateY(0); /* Estado final: posição original */
+    filter: blur(0); /* Estado final: nítido */
+}
+
+/* Nova classe para a animação de saída dos cards */
+article.card.card-hiding {
+    opacity: 0;
+    transform: scale(0.9);
+    filter: blur(4px);
+}
+
+article.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease; /* Transição para o efeito de zoom */
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+article.card:hover {
+    transform: translateY(-5px); /* Move o card para cima no hover */
+    cursor: pointer; /* Muda o cursor para uma mão */
+    box-shadow: 0 0 25px -5px var(--primary-color); /* Glow azul mais forte no hover */
+}
+
+article.card:hover img {
+    transform: scale(1.05); /* Efeito de zoom na imagem */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 600; /* Peso da fonte */
+    font-size: 1.4rem; /* Tamanho da fonte */
+    border-bottom: none; /* Sem borda inferior */
+    padding-bottom: 0; /* Sem espaçamento interno inferior */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--primary-color); /* Cor do texto */
+}
+
+article p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.5rem; /* Margem inferior */
+    color: var(--secondary-color); /* Cor do texto */
+}
+
+article p strong {
+    color: var(--tertiary-color); /* Cor do texto em negrito */
+    font-weight: 400; /* Peso da fonte */
+}
+
+article a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.card-content h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+}
+
+.card-content p {
+    margin: 0.25rem 0;
+    color: var(--tertiary-color);
+}
+
+.card-content p strong {
+    color: #bbb;
+    font-weight: 500;
+}
+
+/* --- Efeito de Loading (Shimmer) --- */
+
+@keyframes shimmer {
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.card.loading .card-content,
+.card.loading img {
+    visibility: hidden; /* Esconde o conteúdo real durante o loading */
+}
+
+.card.loading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+    animation: shimmer 1.5s infinite; /* Aplica a animação */
+}
+
+.card.loading {
+    background-color: #111; /* Um fundo um pouco mais escuro para o esqueleto */
+}
+
+.card.loading:hover {
+    transform: none; /* Desabilita o efeito de hover durante o loading */
+    box-shadow: none;
+}
+
+/* How it works section */
+#how-it-works {
+    text-align: center;
+    padding: 4rem 1rem;
+    margin-bottom: 4rem;
+    background-color: var(--card-bg-color); /* Padrão para o tema escuro */
+    border-radius: 20px; /* Bordas arredondadas para um visual mais suave em ambos os temas */
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo específico para o tema claro, como solicitado */
+body.light-theme #how-it-works {
+    background-color: var(--card-bg-color); /* Branco, para combinar com os cards */
+}
+
+#how-it-works h2 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center; /* Alterado para centralizar */
+    align-items: flex-start; /* Alinha os itens no topo */
+    gap: 1rem; /* Diminui o gap para aproximar */
+}
+
+.step {
+    max-width: 200px;
+    flex-shrink: 0; /* Impede que os steps encolham */
+    opacity: 0; /* Começa invisível para a animação */
+    transform: translateY(20px);
+    filter: blur(4px);
+    transition: all 0.6s ease-out;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 auto 1rem;
+    transition: box-shadow 0.3s ease;
+    box-shadow: 0 0 8px var(--primary-color); /* Adiciona o brilho neon */
+    animation: pulse-light 2.5s infinite ease-in-out; /* Animação de pulso suave e contínua */
+}
+
+/* Animação sequencial para os steps */
+.step.visible {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+}
+
+.step:nth-child(3) { transition-delay: 0.2s; } /* Atraso para o segundo step */
+.step:nth-child(5) { transition-delay: 0.4s; } /* Atraso para o terceiro step */
+
+.step-number:hover {
+    box-shadow: 0 0 15px var(--primary-color), 0 0 25px var(--primary-color); /* Intensifica o brilho no hover */
+}
+
+.step-connector {
+    flex-grow: 1;
+    height: 2px;
+    background-color: var(--card-bg-color);
+    max-width: 100px;
+    margin: 0 1rem;
+    position: relative;
+    top: 25px; /* Alinha verticalmente com o centro dos círculos */
+}
+
+.footer {
+    background-color: var(--card-bg-color);
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.footer-content p {
+    color: var(--tertiary-color); /* Cor do texto */
+    font-size: 0.8rem; /* Tamanho da fonte */
+    line-height: 1.6;
+}
+
+.footer-content strong {
+    color: var(--secondary-color);
+}
+
+/* --- Seção FAQ --- */
+#faq-section {
+    max-width: 900px;
+    margin: 6rem auto 4rem;
+    padding: 0 1rem;
+}
+
+#faq-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: var(--secondary-color);
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--card-bg-color);
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+    cursor: pointer;
+    text-align: left;
+}
+
+.faq-question span {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+    transition: color 0.3s ease;
+}
+
+.faq-question .faq-icon {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--primary-color);
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.faq-question:hover span {
+    color: var(--primary-color);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease-out, opacity 0.3s ease-in-out, padding 0.3s ease;
+    padding: 0 1rem;
+}
+
+.faq-answer p {
+    color: var(--tertiary-color);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.faq-item.active .faq-answer {
+    opacity: 1;
+    max-height: 500px; /* Um valor alto para garantir que o conteúdo caiba */
+    padding: 0 1rem 1.5rem;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+}
+
+.footer-content strong {
+    color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+    .modal-layout {
+        flex-direction: column; /* Empilha a imagem e o texto em telas menores */
+    }
+    .modal-image-container { min-width: auto; }
+
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-wrap: wrap; /* Permite que os itens quebrem a linha */
+        justify-content: center;
+        padding: 1rem; /* Reduz o espaçamento interno */
+        gap: 1.5rem;
+        position: static; /* Remove o header fixo em telas pequenas */
+    }
+
+    .header-left, .header-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero { padding-top: 2rem; }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    header .search-container {
+        flex-wrap: wrap;
+        flex: auto; /* Reseta o crescimento em telas menores */
+        justify-content: center;
+        order: 3; /* Muda a ordem para a busca ficar por último no header */
+        width: 100%;
+    }
+
+    header #search-input { width: 100%; }
+
+    .steps-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    article.card:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+}
+
+/* --- Estilos do Modal --- */
+.modal-container {
+    display: none; /* Começa escondido */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo escurecido */
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modal-container.visible {
+    display: flex;
+    opacity: 1;
+}
+
+.modal {
+    background-color: var(--card-bg-color);
+    padding: 2rem;
+    border-radius: 12px;
+    position: relative;
+    max-width: 850px; /* Aumenta a largura máxima do modal */
+    width: 90%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+}
+
+.modal-container.visible .modal {
+    transform: scale(1);
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    color: var(--tertiary-color);
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.modal-close-btn:hover {
+    color: var(--primary-color);
+}
+
+#modal-content h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.modal-layout {
+    display: flex;
+    gap: 2rem;
+}
+
+.modal-image-container {
+    flex: 1; /* Ocupa metade do espaço */
+    min-width: 300px;
+}
+
+#modal-main-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.modal-thumbnail-container {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.modal-thumbnail {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.2s ease, border-color 0.2s ease;
+    border: 2px solid transparent;
+}
+
+.modal-thumbnail:hover,
+.modal-thumbnail.active {
+    opacity: 1;
+    border-color: var(--primary-color);
+}
+
+.modal-info-container {
+    flex: 1; /* Ocupa a outra metade */
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-info-container .modal-link-btn {
+    margin-top: auto; /* Empurra o botão para o final do container */
+}
+
+.modal-description {
+    color: var(--tertiary-color);
+    font-style: italic;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.modal-link-btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 5px var(--primary-color);
+}
+
+.modal-link-btn:hover {
+    box-shadow: 0 0 15px var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* --- Estilos do Loader da IA --- */
+.loader-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+    color: var(--secondary-color);
+    gap: 1rem;
+}
+
+.loader-spinner {
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid var(--primary-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* --- Scrollbar Customizada --- */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--card-bg-color);
+    border-radius: 10px;
+    border: 2px solid var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
+
+@keyframes pulse-light {
+    0% { box-shadow: 0 0 8px var(--primary-color); }
+    50% { box-shadow: 0 0 22px var(--primary-color), 0 0 10px var(--primary-color); }
+    100% { box-shadow: 0 0 8px var(--primary-color); }
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-wrap: wrap; /* Permite que os itens quebrem a linha */
+        justify-content: center;
+        padding: 1rem; /* Reduz o espaçamento interno */
+        gap: 1.5rem;
+        position: static; /* Remove o header fixo em telas pequenas */
+    }
+
+    .header-left, .header-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero { padding-top: 2rem; }
+}
+
+
+@media (max-width: 480px) {
+    .main-nav {
+        gap: 1rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
+
+@keyframes accelerate-up {
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+
+/* --- Botão Voltar ao Topo --- */
+#back-to-top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 55px; /* Um pouco maior para o ícone */
+    height: 55px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1001; /* Acima do header, mas abaixo de modais */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px); /* O ícone já aponta para cima */
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 0 15px var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px; /* Espaçamento interno para o SVG */
+}
+/* Ajuste para o tema claro */
+body.light-theme #back-to-top-btn {
+    background-color: var(--card-bg-color);
+    color: var(--primary-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+#back-to-top-btn.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#back-to-top-btn.accelerating {
+    animation: accelerate-up 0.8s ease-in forwards;
+}

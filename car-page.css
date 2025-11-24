@@ -1,0 +1,275 @@
+/* Estilos para a página de detalhes do carro (car.html) */
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('https://images.unsplash.com/photo-1617531322474-33a3363cf4de?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'); /* Imagem de fundo */
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1; /* Deixa a imagem ultra discreta */
+    filter: blur(3px) grayscale(50%); /* Desfoque e leve perda de cor */
+    z-index: -1; /* Coloca a imagem atrás do conteúdo */
+    height: 100vh;
+    width: 100vw;
+}
+
+#car-detail-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8rem 1rem 2rem; /* Padding superior para compensar o header fixo */
+}
+
+#car-title-placeholder {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+/* Seletor de Versão/Ano */
+.version-selector {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap; /* Permite que os botões quebrem a linha em telas menores */
+    margin-bottom: 2rem;
+}
+
+.version-btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 1rem;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    background-color: transparent;
+    color: var(--tertiary-color);
+    border: 1px solid var(--card-bg-color);
+}
+
+.version-btn:hover {
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+.version-btn.active {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+/* Galeria de Imagens */
+.gallery-container {
+    margin-bottom: 4rem;
+}
+
+#main-car-image {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    background-color: var(--card-bg-color);
+}
+
+#thumbnail-container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.thumbnail-image {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.thumbnail-image:hover,
+.thumbnail-image.active {
+    opacity: 1;
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+/* Informações e Ficha Técnica */
+#car-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.info-column h2 {
+    font-size: 1.8rem;
+    color: var(--secondary-color);
+    border-bottom: 1px solid var(--card-bg-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.specs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.spec-item {
+    background-color: var(--card-bg-color);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.spec-item strong {
+    display: block;
+    color: var(--tertiary-color);
+    font-size: 0.8rem;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+.spec-item span {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+}
+
+#car-description-placeholder {
+    line-height: 1.7;
+    color: var(--tertiary-color);
+}
+
+/* Estilos para as amostras de cores */
+.color-palette-container {
+    margin-top: 2rem;
+}
+
+.color-palette-container h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--tertiary-color);
+    margin-bottom: 1rem;
+}
+
+#color-swatches {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.color-swatch {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid var(--card-bg-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.color-swatch:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 8px 2px var(--color-shadow, #fff); /* A cor da sombra será definida via JS */
+}
+
+/* Tooltip customizado para as cores */
+#custom-tooltip {
+    position: fixed;
+    background-color: var(--card-bg-color);
+    color: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    z-index: 9999;
+    pointer-events: none; /* Impede que o tooltip intercepte eventos do mouse */
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+#custom-tooltip.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.key-point-container {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: rgba(0, 122, 255, 0.05);
+    border-left: 3px solid var(--primary-color);
+    border-radius: 0 8px 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.key-point-icon {
+    font-size: 1.5rem;
+}
+
+#ai-similar-section {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+/* Seção de Avaliações e Comparação */
+#reviews-section, #comparison-section {
+    margin-bottom: 4rem;
+}
+
+#reviews-section h2, #comparison-section h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.review-card {
+    background-color: var(--card-bg-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.review-card .rating {
+    color: #FFD700; /* Dourado para estrelas */
+    margin-bottom: 0.5rem;
+}
+
+.review-card .author {
+    font-style: italic;
+    color: var(--tertiary-color);
+    text-align: right;
+    margin-top: 1rem;
+}
